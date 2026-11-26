@@ -1,0 +1,15 @@
+# Exclude large training/report/doc artifacts from Vercel Serverless Function bundle
+docs/
+data/raw/
+ml_training/
+scripts/
+tests/
+frontend/
+*.docx
+*.md
+*.tmp
+.env
+neo4j_aura_credentials.txt
+__pycache__/
+*.pyc
+.git/

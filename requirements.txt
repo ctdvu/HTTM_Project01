@@ -1,0 +1,7 @@
+# Lean runtime dependencies for Vercel Python Serverless Function (keeps bundle < 250 MB)
+scikit-learn>=1.5.0
+numpy>=1.26.0
+pandas>=2.1.0
+joblib>=1.4.0
+python-dotenv>=1.0.0
+neo4j>=5.20.0

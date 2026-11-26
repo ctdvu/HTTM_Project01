@@ -2,13 +2,30 @@
 from __future__ import annotations
 
 import json
+import os
+import shutil
 import sqlite3
 from pathlib import Path
 from typing import Any
 
 ROOT = Path(__file__).resolve().parent.parent.parent.parent
 SEED_PATH = ROOT / "data" / "demo" / "synthetic_profiles.json"
-DB_PATH = ROOT / "data" / "demo" / "glucosense_demo.sqlite3"
+_REPO_DB_PATH = ROOT / "data" / "demo" / "glucosense_demo.sqlite3"
+
+
+def _resolve_db_path() -> Path:
+    if os.getenv("VERCEL") or os.getenv("AWS_LAMBDA_FUNCTION_NAME"):
+        tmp_db = Path("/tmp") / "glucosense_demo.sqlite3"
+        if not tmp_db.exists() and _REPO_DB_PATH.exists():
+            try:
+                shutil.copy2(_REPO_DB_PATH, tmp_db)
+            except OSError:
+                pass
+        return tmp_db
+    return _REPO_DB_PATH
+
+
+DB_PATH = _resolve_db_path()
 
 
 def init_demo_db(db_path: Path = DB_PATH) -> None:

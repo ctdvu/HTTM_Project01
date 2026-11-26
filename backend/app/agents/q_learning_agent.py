@@ -205,7 +205,9 @@ class QLearningCareAgent(BaseAgent):
         self.train(episodes=6000, save=True)
 
     def save(self) -> None:
-        self.qtable_path.parent.mkdir(parents=True, exist_ok=True)
+        import os
+
+        target = Path("/tmp/glucosense_rl") / self.qtable_path.name if (os.getenv("VERCEL") or os.getenv("AWS_LAMBDA_FUNCTION_NAME")) else self.qtable_path
         payload = {
             "algorithm": "Multi-step Tabular Q-Learning (epsilon-greedy decay)",
             "alpha": self.alpha,
@@ -214,7 +216,11 @@ class QLearningCareAgent(BaseAgent):
             "learning_curve": self.learning_curve[-80:],
             "q_table": self.q_table,
         }
-        self.qtable_path.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
+        try:
+            target.parent.mkdir(parents=True, exist_ok=True)
+            target.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
+        except OSError:
+            pass
 
     # ------------------------------------------------------------------ learning
     def train(self, episodes: int = 2000, save: bool = True, bucket: int = 250) -> dict[str, Any]:

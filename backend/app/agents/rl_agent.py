@@ -198,7 +198,9 @@ class RLPolicyAgent(BaseAgent):
         self.train_offline(episodes=1000, save=True)
 
     def save(self) -> None:
-        self.qtable_path.parent.mkdir(parents=True, exist_ok=True)
+        import os
+
+        target = Path("/tmp/glucosense_rl") / self.qtable_path.name if (os.getenv("VERCEL") or os.getenv("AWS_LAMBDA_FUNCTION_NAME")) else self.qtable_path
         payload = {
             "algorithm": "Tabular Q-Learning + UCB",
             "alpha": self.alpha,
@@ -210,7 +212,11 @@ class RLPolicyAgent(BaseAgent):
             "q_table": self.q_table,
             "visit_counts": self.visit_counts,
         }
-        self.qtable_path.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
+        try:
+            target.parent.mkdir(parents=True, exist_ok=True)
+            target.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
+        except OSError:
+            pass
 
     def train_offline(self, episodes: int = 800, save: bool = True) -> dict[str, Any]:
         """Train the Q-table on the offline simulated diabetes multi-agent environment using UCB + Q-Learning."""

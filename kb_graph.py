@@ -17,8 +17,6 @@ import re
 from pathlib import Path
 from typing import Any
 
-from scripts.build_neo4j_kb_graph import build_graph_data
-
 
 def load_aura_credentials(env_file: str | Path | None = None) -> dict[str, str]:
     """Đọc thông tin kết nối Neo4j Aura từ file .txt/.env hoặc biến môi trường."""
@@ -52,6 +50,8 @@ class Neo4jKnowledgeGraph:
             if json_path.exists():
                 self.data = json.loads(json_path.read_text(encoding="utf-8"))
             else:
+                from scripts.build_neo4j_kb_graph import build_graph_data
+
                 self.data = build_graph_data()
         self.nodes_by_id: dict[str, dict[str, Any]] = {n["id"]: n for n in self.data["nodes"]}
         self.relationships: list[dict[str, Any]] = self.data["relationships"]
