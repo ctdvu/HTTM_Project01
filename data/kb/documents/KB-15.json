@@ -1,0 +1,16 @@
+{
+  "doc_id": "KB-15",
+  "title": "WHO Guideline on Healthy Diet and Physical Activity for NCD Prevention",
+  "language": "en",
+  "topic": "lifestyle_exercise",
+  "review_status": "approved",
+  "license_status": "approved",
+  "url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet",
+  "pages": [
+    {
+      "page": 3,
+      "section": "Core Principles of a Healthy Diet",
+      "text": "A healthy diet helps protect against noncommunicable diseases including type 2 diabetes. Core principles include: limiting free sugars to less than 10% of total energy intake (ideally below 5%), replacing saturated and trans fats with unsaturated fats, keeping salt intake below 5 g per day (approximately 2 g sodium), and consuming at least 400 g (five portions) of fruits and vegetables daily."
+    }
+  ]
+}

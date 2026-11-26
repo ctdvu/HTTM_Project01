@@ -1,0 +1,207 @@
+{
+  "model_version": "glucosense-no-labs-v1-4c39252ef928",
+  "task": "current_diabetes_classification_no_labs",
+  "usage": "research_and_educational_demo_only",
+  "clinical_validation": false,
+  "selected_candidate": "calibrated_gbdt",
+  "decision_threshold": 0.0541,
+  "feature_columns": [
+    "age",
+    "gender",
+    "bmi",
+    "hypertension",
+    "heart_disease",
+    "smoking_history"
+  ],
+  "feature_attributions": {
+    "age": 0.16858,
+    "bmi": 0.07297,
+    "hypertension": 0.01641,
+    "heart_disease": 0.01003,
+    "smoking_history": 0.00731,
+    "gender": 0.00172
+  },
+  "trained_at_utc": "2026-11-05T17:36:44.002501+00:00",
+  "model_artifact_sha256": "4c39252ef9282409dcec57b04e261f027159151b6a6106bd52a1ac99e850849a",
+  "dataset_sha256": "f233fc470e904201f35310d061cb46ca0a6bc7ca5c3e428b769fb4f87f69929b",
+  "split_stats": {
+    "raw_rows": 100000,
+    "adult_rows_before_dedup": 82781,
+    "duplicates_removed": 3323,
+    "adult_rows_after_dedup": 79458,
+    "train_rows": 51640,
+    "val_rows": 11920,
+    "test_rows": 15898,
+    "fingerprint_groups": 79368,
+    "positive_rate_adults": 0.1057,
+    "lab_proxy_coverage_on_positives": 1.0,
+    "seed": 42
+  },
+  "validation_metrics": {
+    "logistic_regression": {
+      "precision": 0.1711,
+      "recall_sensitivity": 0.9007,
+      "specificity": 0.4849,
+      "f1": 0.2876,
+      "roc_auc": 0.7939,
+      "pr_auc": 0.3193,
+      "brier": 0.1875,
+      "tp": 1134,
+      "fp": 5492,
+      "tn": 5169,
+      "fn": 125,
+      "threshold": 0.3115
+    },
+    "random_forest": {
+      "precision": 0.1678,
+      "recall_sensitivity": 0.8999,
+      "specificity": 0.4729,
+      "f1": 0.2829,
+      "roc_auc": 0.7836,
+      "pr_auc": 0.3036,
+      "brier": 0.1593,
+      "tp": 1133,
+      "fp": 5619,
+      "tn": 5042,
+      "fn": 126,
+      "threshold": 0.2542
+    },
+    "calibrated_gbdt": {
+      "precision": 0.1698,
+      "recall_sensitivity": 0.9015,
+      "specificity": 0.4794,
+      "f1": 0.2858,
+      "roc_auc": 0.7937,
+      "pr_auc": 0.3202,
+      "brier": 0.0825,
+      "tp": 1135,
+      "fp": 5550,
+      "tn": 5111,
+      "fn": 124,
+      "threshold": 0.0541
+    },
+    "mlp_neural_net": {
+      "precision": 0.1714,
+      "recall_sensitivity": 0.8991,
+      "specificity": 0.4866,
+      "f1": 0.2879,
+      "roc_auc": 0.796,
+      "pr_auc": 0.3247,
+      "brier": 0.0823,
+      "tp": 1132,
+      "fp": 5473,
+      "tn": 5188,
+      "fn": 127,
+      "threshold": 0.0468
+    }
+  },
+  "test_metrics": {
+    "logistic_regression": {
+      "precision": 0.1741,
+      "recall_sensitivity": 0.9098,
+      "specificity": 0.4845,
+      "f1": 0.2922,
+      "roc_auc": 0.7929,
+      "pr_auc": 0.3049,
+      "brier": 0.1861,
+      "tp": 1543,
+      "fp": 7321,
+      "tn": 6881,
+      "fn": 153,
+      "threshold": 0.3115
+    },
+    "random_forest": {
+      "precision": 0.1702,
+      "recall_sensitivity": 0.9062,
+      "specificity": 0.4722,
+      "f1": 0.2865,
+      "roc_auc": 0.7845,
+      "pr_auc": 0.2928,
+      "brier": 0.158,
+      "tp": 1537,
+      "fp": 7496,
+      "tn": 6706,
+      "fn": 159,
+      "threshold": 0.2542
+    },
+    "calibrated_gbdt": {
+      "precision": 0.1735,
+      "recall_sensitivity": 0.9121,
+      "specificity": 0.481,
+      "f1": 0.2915,
+      "roc_auc": 0.7961,
+      "pr_auc": 0.3107,
+      "brier": 0.0835,
+      "tp": 1547,
+      "fp": 7371,
+      "tn": 6831,
+      "fn": 149,
+      "threshold": 0.0541
+    },
+    "mlp_neural_net": {
+      "precision": 0.1746,
+      "recall_sensitivity": 0.9074,
+      "specificity": 0.4877,
+      "f1": 0.2929,
+      "roc_auc": 0.7961,
+      "pr_auc": 0.3118,
+      "brier": 0.0834,
+      "tp": 1539,
+      "fp": 7275,
+      "tn": 6927,
+      "fn": 157,
+      "threshold": 0.0468
+    }
+  },
+  "subgroup_audit": [
+    {
+      "variable": "gender",
+      "group": "Female",
+      "n": 9571,
+      "recall": 0.893,
+      "specificity": 0.543
+    },
+    {
+      "variable": "gender",
+      "group": "Male",
+      "n": 6326,
+      "recall": 0.934,
+      "specificity": 0.384
+    },
+    {
+      "variable": "gender",
+      "group": "Other",
+      "n": 1,
+      "recall": "Thiếu mẫu",
+      "specificity": "Thiếu mẫu"
+    },
+    {
+      "variable": "age_band",
+      "group": "18-29",
+      "n": 2858,
+      "recall": 0.075,
+      "specificity": 0.989
+    },
+    {
+      "variable": "age_band",
+      "group": "30-44",
+      "n": 3855,
+      "recall": 0.568,
+      "specificity": 0.763
+    },
+    {
+      "variable": "age_band",
+      "group": "45-59",
+      "n": 4449,
+      "recall": 0.938,
+      "specificity": 0.286
+    },
+    {
+      "variable": "age_band",
+      "group": "60+",
+      "n": 4736,
+      "recall": 0.996,
+      "specificity": 0.03
+    }
+  ]
+}

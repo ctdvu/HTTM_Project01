@@ -1,0 +1,163 @@
+{
+  "model_version": "diabetes_dl_v1-a8194c47d589",
+  "model_family": "Deep Learning (Calibrated Multi-Layer Perceptron Neural Network)",
+  "model_architecture": {
+    "type": "Feedforward Deep Neural Network (MLPClassifier + Isotonic Calibration)",
+    "hidden_layers": [
+      128,
+      64,
+      32
+    ],
+    "activation": "ReLU",
+    "optimizer": "Adam (lr=0.001, l2_alpha=0.001, early_stopping=True)",
+    "calibration": "CalibratedClassifierCV(method='isotonic', cv=3)"
+  },
+  "training_dataset": {
+    "name": "diabetes_prediction_dataset.csv",
+    "dataset_sha256": "f233fc470e904201f35310d061cb46ca0a6bc7ca5c3e428b769fb4f87f69929b",
+    "target_column": "diabetes",
+    "split_strategy": "GroupShuffleSplit by patient fingerprint (no leakage)",
+    "split_stats": {
+      "raw_rows": 100000,
+      "adult_rows_before_dedup": 82781,
+      "duplicates_removed": 3323,
+      "adult_rows_after_dedup": 79458,
+      "train_rows": 51640,
+      "val_rows": 11920,
+      "test_rows": 15898,
+      "fingerprint_groups": 79368,
+      "positive_rate_adults": 0.1057,
+      "lab_proxy_coverage_on_positives": 1.0,
+      "seed": 42
+    }
+  },
+  "feature_columns": [
+    "age",
+    "gender",
+    "bmi",
+    "hypertension",
+    "heart_disease",
+    "smoking_history"
+  ],
+  "preprocessing_method": {
+    "numeric_features": [
+      "age",
+      "bmi",
+      "hypertension",
+      "heart_disease"
+    ],
+    "numeric_transform": "StandardScaler",
+    "categorical_features": [
+      "gender",
+      "smoking_history"
+    ],
+    "categorical_transform": "OneHotEncoder(handle_unknown='ignore')"
+  },
+  "output_format": {
+    "prediction": "int (0 or 1 based on decision_threshold)",
+    "score": "float in [0, 1] (isotonic-calibrated probability)",
+    "decision_threshold": 0.0523,
+    "risk_band": "str"
+  },
+  "task": "current_diabetes_classification_no_labs_dl",
+  "usage": "research_and_educational_demo_only",
+  "clinical_validation": false,
+  "selected_candidate": "calibrated_deep_mlp",
+  "decision_threshold": 0.0523,
+  "threshold_selection": {
+    "target_recall": 0.9,
+    "validation_recall": 0.9023,
+    "validation_specificity": 0.4896,
+    "target_met": true,
+    "threshold": 0.0523
+  },
+  "feature_attributions": {
+    "age": 0.152,
+    "bmi": 0.06728,
+    "hypertension": 0.01818,
+    "heart_disease": 0.01608,
+    "smoking_history": 0.01047,
+    "gender": 0.00443
+  },
+  "trained_at_utc": "2026-11-26T13:56:14.114614+00:00",
+  "model_artifact_sha256": "a8194c47d589101e8114ded5eb16721d6e057076c3b3c3e66be1581fa6ef7aea",
+  "validation_metrics": {
+    "precision": 0.1727,
+    "recall_sensitivity": 0.9023,
+    "specificity": 0.4896,
+    "f1": 0.2899,
+    "roc_auc": 0.7962,
+    "pr_auc": 0.3206,
+    "brier": 0.0823,
+    "tp": 1136,
+    "fp": 5441,
+    "tn": 5220,
+    "fn": 123,
+    "threshold": 0.0523
+  },
+  "test_metrics": {
+    "precision": 0.1759,
+    "recall_sensitivity": 0.9092,
+    "specificity": 0.4915,
+    "f1": 0.2948,
+    "roc_auc": 0.7967,
+    "pr_auc": 0.3098,
+    "brier": 0.0835,
+    "tp": 1542,
+    "fp": 7222,
+    "tn": 6980,
+    "fn": 154,
+    "threshold": 0.0523
+  },
+  "subgroup_audit": [
+    {
+      "variable": "gender",
+      "group": "Female",
+      "n": 9571,
+      "recall": 0.887,
+      "specificity": 0.557
+    },
+    {
+      "variable": "gender",
+      "group": "Male",
+      "n": 6326,
+      "recall": 0.934,
+      "specificity": 0.389
+    },
+    {
+      "variable": "gender",
+      "group": "Other",
+      "n": 1,
+      "recall": "Thiếu mẫu",
+      "specificity": "Thiếu mẫu"
+    },
+    {
+      "variable": "age_band",
+      "group": "18-29",
+      "n": 2858,
+      "recall": 0.125,
+      "specificity": 0.975
+    },
+    {
+      "variable": "age_band",
+      "group": "30-44",
+      "n": 3855,
+      "recall": 0.557,
+      "specificity": 0.797
+    },
+    {
+      "variable": "age_band",
+      "group": "45-59",
+      "n": 4449,
+      "recall": 0.928,
+      "specificity": 0.302
+    },
+    {
+      "variable": "age_band",
+      "group": "60+",
+      "n": 4736,
+      "recall": 0.996,
+      "specificity": 0.029
+    }
+  ]
+}

@@ -1,0 +1,246 @@
+[
+  {
+    "profile_id": "P-01",
+    "full_name": "Hồ sơ mô phỏng P-01 (Nam, 56 tuổi - Nguy cơ cao)",
+    "age": 56,
+    "gender": "Male",
+    "height_cm": 168.0,
+    "weight_kg": 76.5,
+    "bmi": 27.1,
+    "hypertension": 1,
+    "heart_disease": 0,
+    "smoking_history": "former",
+    "family_history_diabetes": true,
+    "physical_activity": "low",
+    "note": "Hồ sơ tổng hợp minh họa người trung niên thừa cân kèm tăng huyết áp.",
+    "glucose_readings": [
+      {
+        "recorded_at": "2026-10-20T06:45:00",
+        "value": 6.4,
+        "unit": "mmol/L",
+        "context": "fasting"
+      },
+      {
+        "recorded_at": "2026-10-24T06:50:00",
+        "value": 6.8,
+        "unit": "mmol/L",
+        "context": "fasting"
+      },
+      {
+        "recorded_at": "2026-10-28T07:00:00",
+        "value": 6.6,
+        "unit": "mmol/L",
+        "context": "fasting"
+      },
+      {
+        "recorded_at": "2026-11-01T06:40:00",
+        "value": 7.1,
+        "unit": "mmol/L",
+        "context": "fasting"
+      },
+      {
+        "recorded_at": "2026-11-04T06:45:00",
+        "value": 6.9,
+        "unit": "mmol/L",
+        "context": "fasting"
+      }
+    ],
+    "lab_results": [
+      {
+        "test_name": "HbA1c",
+        "value": 6.3,
+        "unit": "%",
+        "recorded_at": "2026-11-01"
+      },
+      {
+        "test_name": "Fasting Glucose",
+        "value": 124.0,
+        "unit": "mg/dL",
+        "recorded_at": "2026-11-04"
+      }
+    ]
+  },
+  {
+    "profile_id": "P-02",
+    "full_name": "Hồ sơ mô phỏng P-02 (Nữ, 32 tuổi - Nguy cơ thấp)",
+    "age": 32,
+    "gender": "Female",
+    "height_cm": 160.0,
+    "weight_kg": 52.0,
+    "bmi": 20.31,
+    "hypertension": 0,
+    "heart_disease": 0,
+    "smoking_history": "never",
+    "family_history_diabetes": false,
+    "physical_activity": "regular",
+    "note": "Hồ sơ tổng hợp minh họa người trẻ có chỉ số BMI và đường huyết trong giới hạn bình thường.",
+    "glucose_readings": [
+      {
+        "recorded_at": "2026-10-21T07:00:00",
+        "value": 4.9,
+        "unit": "mmol/L",
+        "context": "fasting"
+      },
+      {
+        "recorded_at": "2026-10-26T07:05:00",
+        "value": 5.1,
+        "unit": "mmol/L",
+        "context": "fasting"
+      },
+      {
+        "recorded_at": "2026-10-31T06:55:00",
+        "value": 4.8,
+        "unit": "mmol/L",
+        "context": "fasting"
+      },
+      {
+        "recorded_at": "2026-11-04T07:00:00",
+        "value": 5.0,
+        "unit": "mmol/L",
+        "context": "fasting"
+      }
+    ],
+    "lab_results": [
+      {
+        "test_name": "HbA1c",
+        "value": 5.2,
+        "unit": "%",
+        "recorded_at": "2026-11-01"
+      },
+      {
+        "test_name": "Fasting Glucose",
+        "value": 90.0,
+        "unit": "mg/dL",
+        "recorded_at": "2026-11-04"
+      }
+    ]
+  },
+  {
+    "profile_id": "P-03",
+    "full_name": "Hồ sơ mô phỏng P-03 (Nam, 64 tuổi - Đa bệnh nền)",
+    "age": 64,
+    "gender": "Male",
+    "height_cm": 165.0,
+    "weight_kg": 79.0,
+    "bmi": 29.02,
+    "hypertension": 1,
+    "heart_disease": 1,
+    "smoking_history": "current",
+    "family_history_diabetes": true,
+    "physical_activity": "low",
+    "note": "Hồ sơ tổng hợp minh họa người cao tuổi có cả tăng huyết áp và bệnh tim mạch.",
+    "glucose_readings": [
+      {
+        "recorded_at": "2026-10-19T06:30:00",
+        "value": 7.6,
+        "unit": "mmol/L",
+        "context": "fasting"
+      },
+      {
+        "recorded_at": "2026-10-25T06:30:00",
+        "value": 8.1,
+        "unit": "mmol/L",
+        "context": "fasting"
+      },
+      {
+        "recorded_at": "2026-10-30T06:35:00",
+        "value": 7.8,
+        "unit": "mmol/L",
+        "context": "fasting"
+      },
+      {
+        "recorded_at": "2026-11-04T06:30:00",
+        "value": 8.3,
+        "unit": "mmol/L",
+        "context": "fasting"
+      }
+    ],
+    "lab_results": [
+      {
+        "test_name": "HbA1c",
+        "value": 7.2,
+        "unit": "%",
+        "recorded_at": "2026-11-02"
+      },
+      {
+        "test_name": "Fasting Glucose",
+        "value": 149.0,
+        "unit": "mg/dL",
+        "recorded_at": "2026-11-04"
+      }
+    ]
+  },
+  {
+    "profile_id": "P-04",
+    "full_name": "Hồ sơ mô phỏng P-04 (Nữ, 47 tuổi - Tiền đái tháo đường)",
+    "age": 47,
+    "gender": "Female",
+    "height_cm": 156.0,
+    "weight_kg": 60.5,
+    "bmi": 24.86,
+    "hypertension": 0,
+    "heart_disease": 0,
+    "smoking_history": "never",
+    "family_history_diabetes": true,
+    "physical_activity": "low",
+    "note": "Hồ sơ tổng hợp minh họa nhóm trung niên có yếu tố gia đình và rối loạn đường huyết lúc đói.",
+    "glucose_readings": [
+      {
+        "recorded_at": "2026-10-22T07:10:00",
+        "value": 5.9,
+        "unit": "mmol/L",
+        "context": "fasting"
+      },
+      {
+        "recorded_at": "2026-10-29T07:00:00",
+        "value": 6.1,
+        "unit": "mmol/L",
+        "context": "fasting"
+      },
+      {
+        "recorded_at": "2026-11-04T07:05:00",
+        "value": 6.0,
+        "unit": "mmol/L",
+        "context": "fasting"
+      }
+    ],
+    "lab_results": [
+      {
+        "test_name": "HbA1c",
+        "value": 5.9,
+        "unit": "%",
+        "recorded_at": "2026-11-01"
+      },
+      {
+        "test_name": "Fasting Glucose",
+        "value": 108.0,
+        "unit": "mg/dL",
+        "recorded_at": "2026-11-04"
+      }
+    ]
+  },
+  {
+    "profile_id": "P-05",
+    "full_name": "Hồ sơ mô phỏng P-05 (Nam, 41 tuổi - Thiếu dữ liệu BMI)",
+    "age": 41,
+    "gender": "Male",
+    "height_cm": null,
+    "weight_kg": null,
+    "bmi": null,
+    "hypertension": 0,
+    "heart_disease": 0,
+    "smoking_history": "never",
+    "family_history_diabetes": false,
+    "physical_activity": "regular",
+    "note": "Hồ sơ tổng hợp dùng để kiểm thử xử lý thiếu biến đầu vào (feature contract validation).",
+    "glucose_readings": [
+      {
+        "recorded_at": "2026-11-03T07:00:00",
+        "value": 5.3,
+        "unit": "mmol/L",
+        "context": "fasting"
+      }
+    ],
+    "lab_results": []
+  }
+]

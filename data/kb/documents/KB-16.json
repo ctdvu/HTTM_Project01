@@ -1,0 +1,16 @@
+{
+  "doc_id": "KB-16",
+  "title": "Phân loại Chỉ số Khối cơ thể (BMI) cho Người trưởng thành Châu Á - Thái Bình Dương (WHO WPRO & Bộ Y tế)",
+  "language": "vi",
+  "topic": "anthropometry_bmi",
+  "review_status": "approved",
+  "license_status": "approved",
+  "url": "https://iris.who.int/handle/10665/206936",
+  "pages": [
+    {
+      "page": 18,
+      "section": "Công thức BMI và Ngưỡng phân loại cho người Châu Á",
+      "text": "Chỉ số khối cơ thể (Body Mass Index - BMI) được tính bằng công thức: BMI = Cân nặng (kg) / [Chiều cao (m)]^2.\nĐối với người trưởng thành khu vực Châu Á - Thái Bình Dương (áp dụng trong sàng lọc đái tháo đường tại Việt Nam theo Quyết định 3087/QĐ-BYT):\n- Nhẹ cân (thiếu cân): BMI < 18,5 kg/m2\n- Bình thường: 18,5 <= BMI < 23,0 kg/m2\n- Thừa cân: 23,0 <= BMI < 25,0 kg/m2\n- Béo phì độ I: 25,0 <= BMI < 30,0 kg/m2\n- Béo phì độ II: BMI >= 30,0 kg/m2.\n(Theo thang WHO quốc tế chung: thừa cân từ 25,0 - 29,9 kg/m2 và béo phì từ 30,0 kg/m2 trở lên)."
+    }
+  ]
+}

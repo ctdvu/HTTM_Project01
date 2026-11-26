@@ -1,0 +1,16 @@
+{
+  "doc_id": "KB-11",
+  "title": "WHO Package of Essential Noncommunicable (PEN) Disease Interventions for Primary Health Care",
+  "language": "en",
+  "topic": "primary_care",
+  "review_status": "approved",
+  "license_status": "approved",
+  "url": "https://www.who.int/publications/i/item/9789240009226",
+  "pages": [
+    {
+      "page": 25,
+      "section": "WHO PEN Primary Care Protocol for Type 2 Diabetes",
+      "text": "WHO PEN recommends integrated primary care management for diabetes and hypertension, including cardiovascular risk assessment, counselling on healthy diet, tobacco cessation, regular physical activity, weight control, annual foot and eye examinations, and timely referral for emergency signs such as altered consciousness, severe dehydration, ketoacidosis, or severe hypoglycaemia."
+    }
+  ]
+}

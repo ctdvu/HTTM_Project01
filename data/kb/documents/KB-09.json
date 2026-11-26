@@ -1,0 +1,16 @@
+{
+  "doc_id": "KB-09",
+  "title": "Hướng dẫn Tự theo dõi Đường huyết Mao mạch tại nhà (SMBG)",
+  "language": "vi",
+  "topic": "monitoring",
+  "review_status": "approved",
+  "license_status": "approved",
+  "url": "https://cdc.gov/diabetes/treatment/monitoring-blood-sugar.html",
+  "pages": [
+    {
+      "page": 2,
+      "section": "Ý nghĩa của việc theo dõi glucose máu và HbA1c",
+      "text": "Theo dõi glucose máu giúp người bệnh và nhân viên y tế biết mức đường huyết đáp ứng ra sao với bữa ăn, vận động và phác đồ điều trị, đồng thời phát hiện kịp thời tình trạng hạ đường huyết hoặc tăng đường huyết quá mức.\nThời điểm đo thường gặp gồm: lúc đói buổi sáng (nhịn ăn ít nhất 8 giờ), trước bữa ăn, sau bữa ăn 1 - 2 giờ (tính từ lúc bắt đầu ăn), trước khi đi ngủ hoặc ngay khi có triệu chứng nghi ngờ hạ đường huyết.\nXét nghiệm HbA1c phản ánh mức đường huyết trung bình trong khoảng 2 đến 3 tháng trước đó (gắn với đời sống hồng cầu khoảng 120 ngày), do đó HbA1c và đo đường huyết mao mạch hàng ngày bổ sung cho nhau chứ không thay thế hoàn toàn nhau."
+    }
+  ]
+}

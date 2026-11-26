@@ -1,0 +1,293 @@
+{
+  "algorithm": "Tabular Q-Learning + UCB",
+  "alpha": 0.2,
+  "gamma": 0.85,
+  "epsilon": 0.08,
+  "total_episodes": 1211,
+  "online_updates": 11,
+  "cumulative_reward": 1080.8372,
+  "q_table": {
+    "general_education|meas=0|prof=0": {
+      "RULE_FIRST_RAG": 0.182692,
+      "GRAPH_DEEP_SYNTHESIS": 0.380815,
+      "ML_RISK_COACHING_PLAN": 0.120142,
+      "CONCISE_KB_DIRECT": 0.913301,
+      "DETAILED_LIFESTYLE_COACH": 0.207726
+    },
+    "screening_qd3087|meas=1|prof=0": {
+      "RULE_FIRST_RAG": 0.913285,
+      "GRAPH_DEEP_SYNTHESIS": 0.065293,
+      "ML_RISK_COACHING_PLAN": 0.294736,
+      "CONCISE_KB_DIRECT": 0.053787,
+      "DETAILED_LIFESTYLE_COACH": 0.216173
+    },
+    "general_education|meas=1|prof=0": {
+      "RULE_FIRST_RAG": 0.097858,
+      "GRAPH_DEEP_SYNTHESIS": 0.298784,
+      "ML_RISK_COACHING_PLAN": 0.052317,
+      "CONCISE_KB_DIRECT": 0.891099,
+      "DETAILED_LIFESTYLE_COACH": 0.114894
+    },
+    "lab_or_bmi|meas=1|prof=0": {
+      "RULE_FIRST_RAG": 0.955602,
+      "GRAPH_DEEP_SYNTHESIS": 0.158354,
+      "ML_RISK_COACHING_PLAN": 0.203155,
+      "CONCISE_KB_DIRECT": 0.154286,
+      "DETAILED_LIFESTYLE_COACH": 0.181446
+    },
+    "general_education|meas=1|prof=1": {
+      "RULE_FIRST_RAG": 0.094044,
+      "GRAPH_DEEP_SYNTHESIS": 0.291068,
+      "ML_RISK_COACHING_PLAN": 0.064725,
+      "CONCISE_KB_DIRECT": 0.90006,
+      "DETAILED_LIFESTYLE_COACH": 0.118233
+    },
+    "screening_qd3087|meas=0|prof=1": {
+      "RULE_FIRST_RAG": 0.919106,
+      "GRAPH_DEEP_SYNTHESIS": 0.155606,
+      "ML_RISK_COACHING_PLAN": 0.281234,
+      "CONCISE_KB_DIRECT": 0.130868,
+      "DETAILED_LIFESTYLE_COACH": 0.226721
+    },
+    "screening_qd3087|meas=1|prof=1": {
+      "RULE_FIRST_RAG": 0.894674,
+      "GRAPH_DEEP_SYNTHESIS": 0.06242,
+      "ML_RISK_COACHING_PLAN": 0.274121,
+      "CONCISE_KB_DIRECT": 0.058623,
+      "DETAILED_LIFESTYLE_COACH": 0.127788
+    },
+    "ml_profile_risk|meas=0|prof=1": {
+      "RULE_FIRST_RAG": 0.262078,
+      "GRAPH_DEEP_SYNTHESIS": 0.127316,
+      "ML_RISK_COACHING_PLAN": 0.963371,
+      "CONCISE_KB_DIRECT": 0.098247,
+      "DETAILED_LIFESTYLE_COACH": 0.294046
+    },
+    "lab_or_bmi|meas=1|prof=1": {
+      "RULE_FIRST_RAG": 0.991088,
+      "GRAPH_DEEP_SYNTHESIS": 0.160246,
+      "ML_RISK_COACHING_PLAN": 0.276,
+      "CONCISE_KB_DIRECT": 0.144456,
+      "DETAILED_LIFESTYLE_COACH": 0.247028
+    },
+    "lifestyle_and_care|meas=0|prof=0": {
+      "RULE_FIRST_RAG": 0.16836,
+      "GRAPH_DEEP_SYNTHESIS": 0.206685,
+      "ML_RISK_COACHING_PLAN": 0.217669,
+      "CONCISE_KB_DIRECT": 0.191955,
+      "DETAILED_LIFESTYLE_COACH": 0.932614
+    },
+    "lifestyle_and_care|meas=0|prof=1": {
+      "RULE_FIRST_RAG": 0.164063,
+      "GRAPH_DEEP_SYNTHESIS": 0.178717,
+      "ML_RISK_COACHING_PLAN": 0.196525,
+      "CONCISE_KB_DIRECT": 0.168961,
+      "DETAILED_LIFESTYLE_COACH": 0.95112
+    },
+    "lifestyle_and_care|meas=1|prof=0": {
+      "RULE_FIRST_RAG": 0.082678,
+      "GRAPH_DEEP_SYNTHESIS": 0.214396,
+      "ML_RISK_COACHING_PLAN": 0.217164,
+      "CONCISE_KB_DIRECT": 0.093205,
+      "DETAILED_LIFESTYLE_COACH": 0.928866
+    },
+    "diagnosis_or_complications|meas=0|prof=1": {
+      "RULE_FIRST_RAG": 0.187642,
+      "GRAPH_DEEP_SYNTHESIS": 0.960075,
+      "ML_RISK_COACHING_PLAN": 0.06833,
+      "CONCISE_KB_DIRECT": 0.24175,
+      "DETAILED_LIFESTYLE_COACH": 0.235884
+    },
+    "lifestyle_and_care|meas=1|prof=1": {
+      "RULE_FIRST_RAG": 0.092153,
+      "GRAPH_DEEP_SYNTHESIS": 0.223653,
+      "ML_RISK_COACHING_PLAN": 0.215244,
+      "CONCISE_KB_DIRECT": 0.10648,
+      "DETAILED_LIFESTYLE_COACH": 0.947192
+    },
+    "general_education|meas=0|prof=1": {
+      "RULE_FIRST_RAG": 0.170831,
+      "GRAPH_DEEP_SYNTHESIS": 0.285156,
+      "ML_RISK_COACHING_PLAN": 0.107659,
+      "CONCISE_KB_DIRECT": 0.902995,
+      "DETAILED_LIFESTYLE_COACH": 0.204035
+    },
+    "ml_profile_risk|meas=1|prof=1": {
+      "RULE_FIRST_RAG": 0.189808,
+      "GRAPH_DEEP_SYNTHESIS": 0.151305,
+      "ML_RISK_COACHING_PLAN": 0.97534,
+      "CONCISE_KB_DIRECT": 0.09597,
+      "DETAILED_LIFESTYLE_COACH": 0.209772
+    },
+    "screening_qd3087|meas=0|prof=0": {
+      "RULE_FIRST_RAG": 0.898441,
+      "GRAPH_DEEP_SYNTHESIS": 0.086093,
+      "ML_RISK_COACHING_PLAN": 0.278303,
+      "CONCISE_KB_DIRECT": 0.071647,
+      "DETAILED_LIFESTYLE_COACH": 0.124599
+    },
+    "diagnosis_or_complications|meas=0|prof=0": {
+      "RULE_FIRST_RAG": 0.189492,
+      "GRAPH_DEEP_SYNTHESIS": 0.918355,
+      "ML_RISK_COACHING_PLAN": 0.126542,
+      "CONCISE_KB_DIRECT": 0.249099,
+      "DETAILED_LIFESTYLE_COACH": 0.192836
+    },
+    "diagnosis_or_complications|meas=1|prof=1": {
+      "RULE_FIRST_RAG": 0.099559,
+      "GRAPH_DEEP_SYNTHESIS": 0.934116,
+      "ML_RISK_COACHING_PLAN": 0.063435,
+      "CONCISE_KB_DIRECT": 0.131381,
+      "DETAILED_LIFESTYLE_COACH": 0.110423
+    },
+    "diagnosis_or_complications|meas=1|prof=0": {
+      "RULE_FIRST_RAG": 0.136146,
+      "GRAPH_DEEP_SYNTHESIS": 0.935027,
+      "ML_RISK_COACHING_PLAN": 0.08449,
+      "CONCISE_KB_DIRECT": 0.129534,
+      "DETAILED_LIFESTYLE_COACH": 0.107719
+    }
+  },
+  "visit_counts": {
+    "general_education|meas=0|prof=0": {
+      "RULE_FIRST_RAG": 2,
+      "GRAPH_DEEP_SYNTHESIS": 3,
+      "ML_RISK_COACHING_PLAN": 2,
+      "CONCISE_KB_DIRECT": 58,
+      "DETAILED_LIFESTYLE_COACH": 2
+    },
+    "screening_qd3087|meas=1|prof=0": {
+      "RULE_FIRST_RAG": 27,
+      "GRAPH_DEEP_SYNTHESIS": 1,
+      "ML_RISK_COACHING_PLAN": 2,
+      "CONCISE_KB_DIRECT": 1,
+      "DETAILED_LIFESTYLE_COACH": 2
+    },
+    "general_education|meas=1|prof=0": {
+      "RULE_FIRST_RAG": 1,
+      "GRAPH_DEEP_SYNTHESIS": 2,
+      "ML_RISK_COACHING_PLAN": 1,
+      "CONCISE_KB_DIRECT": 37,
+      "DETAILED_LIFESTYLE_COACH": 1
+    },
+    "lab_or_bmi|meas=1|prof=0": {
+      "RULE_FIRST_RAG": 85,
+      "GRAPH_DEEP_SYNTHESIS": 2,
+      "ML_RISK_COACHING_PLAN": 2,
+      "CONCISE_KB_DIRECT": 2,
+      "DETAILED_LIFESTYLE_COACH": 2
+    },
+    "general_education|meas=1|prof=1": {
+      "RULE_FIRST_RAG": 1,
+      "GRAPH_DEEP_SYNTHESIS": 2,
+      "ML_RISK_COACHING_PLAN": 1,
+      "CONCISE_KB_DIRECT": 30,
+      "DETAILED_LIFESTYLE_COACH": 1
+    },
+    "screening_qd3087|meas=0|prof=1": {
+      "RULE_FIRST_RAG": 54,
+      "GRAPH_DEEP_SYNTHESIS": 2,
+      "ML_RISK_COACHING_PLAN": 2,
+      "CONCISE_KB_DIRECT": 2,
+      "DETAILED_LIFESTYLE_COACH": 2
+    },
+    "screening_qd3087|meas=1|prof=1": {
+      "RULE_FIRST_RAG": 30,
+      "GRAPH_DEEP_SYNTHESIS": 1,
+      "ML_RISK_COACHING_PLAN": 2,
+      "CONCISE_KB_DIRECT": 1,
+      "DETAILED_LIFESTYLE_COACH": 1
+    },
+    "ml_profile_risk|meas=0|prof=1": {
+      "RULE_FIRST_RAG": 3,
+      "GRAPH_DEEP_SYNTHESIS": 2,
+      "ML_RISK_COACHING_PLAN": 146,
+      "CONCISE_KB_DIRECT": 2,
+      "DETAILED_LIFESTYLE_COACH": 3
+    },
+    "lab_or_bmi|meas=1|prof=1": {
+      "RULE_FIRST_RAG": 96,
+      "GRAPH_DEEP_SYNTHESIS": 2,
+      "ML_RISK_COACHING_PLAN": 3,
+      "CONCISE_KB_DIRECT": 2,
+      "DETAILED_LIFESTYLE_COACH": 3
+    },
+    "lifestyle_and_care|meas=0|prof=0": {
+      "RULE_FIRST_RAG": 2,
+      "GRAPH_DEEP_SYNTHESIS": 2,
+      "ML_RISK_COACHING_PLAN": 2,
+      "CONCISE_KB_DIRECT": 2,
+      "DETAILED_LIFESTYLE_COACH": 60
+    },
+    "lifestyle_and_care|meas=0|prof=1": {
+      "RULE_FIRST_RAG": 2,
+      "GRAPH_DEEP_SYNTHESIS": 2,
+      "ML_RISK_COACHING_PLAN": 2,
+      "CONCISE_KB_DIRECT": 2,
+      "DETAILED_LIFESTYLE_COACH": 67
+    },
+    "lifestyle_and_care|meas=1|prof=0": {
+      "RULE_FIRST_RAG": 1,
+      "GRAPH_DEEP_SYNTHESIS": 2,
+      "ML_RISK_COACHING_PLAN": 2,
+      "CONCISE_KB_DIRECT": 1,
+      "DETAILED_LIFESTYLE_COACH": 28
+    },
+    "diagnosis_or_complications|meas=0|prof=1": {
+      "RULE_FIRST_RAG": 2,
+      "GRAPH_DEEP_SYNTHESIS": 56,
+      "ML_RISK_COACHING_PLAN": 1,
+      "CONCISE_KB_DIRECT": 2,
+      "DETAILED_LIFESTYLE_COACH": 2
+    },
+    "lifestyle_and_care|meas=1|prof=1": {
+      "RULE_FIRST_RAG": 1,
+      "GRAPH_DEEP_SYNTHESIS": 2,
+      "ML_RISK_COACHING_PLAN": 2,
+      "CONCISE_KB_DIRECT": 1,
+      "DETAILED_LIFESTYLE_COACH": 25
+    },
+    "general_education|meas=0|prof=1": {
+      "RULE_FIRST_RAG": 2,
+      "GRAPH_DEEP_SYNTHESIS": 2,
+      "ML_RISK_COACHING_PLAN": 2,
+      "CONCISE_KB_DIRECT": 50,
+      "DETAILED_LIFESTYLE_COACH": 2
+    },
+    "ml_profile_risk|meas=1|prof=1": {
+      "RULE_FIRST_RAG": 2,
+      "GRAPH_DEEP_SYNTHESIS": 2,
+      "ML_RISK_COACHING_PLAN": 61,
+      "CONCISE_KB_DIRECT": 2,
+      "DETAILED_LIFESTYLE_COACH": 2
+    },
+    "screening_qd3087|meas=0|prof=0": {
+      "RULE_FIRST_RAG": 49,
+      "GRAPH_DEEP_SYNTHESIS": 1,
+      "ML_RISK_COACHING_PLAN": 2,
+      "CONCISE_KB_DIRECT": 1,
+      "DETAILED_LIFESTYLE_COACH": 1
+    },
+    "diagnosis_or_complications|meas=0|prof=0": {
+      "RULE_FIRST_RAG": 2,
+      "GRAPH_DEEP_SYNTHESIS": 56,
+      "ML_RISK_COACHING_PLAN": 2,
+      "CONCISE_KB_DIRECT": 2,
+      "DETAILED_LIFESTYLE_COACH": 2
+    },
+    "diagnosis_or_complications|meas=1|prof=1": {
+      "RULE_FIRST_RAG": 1,
+      "GRAPH_DEEP_SYNTHESIS": 22,
+      "ML_RISK_COACHING_PLAN": 1,
+      "CONCISE_KB_DIRECT": 1,
+      "DETAILED_LIFESTYLE_COACH": 1
+    },
+    "diagnosis_or_complications|meas=1|prof=0": {
+      "RULE_FIRST_RAG": 1,
+      "GRAPH_DEEP_SYNTHESIS": 36,
+      "ML_RISK_COACHING_PLAN": 1,
+      "CONCISE_KB_DIRECT": 1,
+      "DETAILED_LIFESTYLE_COACH": 1
+    }
+  }
+}

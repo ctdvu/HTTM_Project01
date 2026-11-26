@@ -1,0 +1,30 @@
+# Secrets & local credentials (NEVER commit)
+.env
+.env.*
+!.env.example
+neo4j_aura_credentials.txt
+
+# Python caches & virtualenvs
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+
+# Node / Frontend build artifacts
+node_modules/
+frontend/dist/
+
+# Word lock files & temporary backup/draft copies
+~$*.docx
+project01_v23_updated.docx
+project01_v23_boido.docx
+project01_v23_boido_full.docx
+docs/project01_*_backup.docx
+
+# OS / IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

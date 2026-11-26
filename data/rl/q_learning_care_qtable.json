@@ -1,0 +1,470 @@
+{
+  "algorithm": "Multi-step Tabular Q-Learning (epsilon-greedy decay)",
+  "alpha": 0.15,
+  "gamma": 0.9,
+  "total_episodes": 7000,
+  "learning_curve": [
+    0.183,
+    0.611,
+    0.78,
+    1.0902,
+    1.212,
+    1.483,
+    1.4958,
+    1.523,
+    1.7122,
+    1.5684,
+    1.4942,
+    1.5594,
+    1.7168,
+    1.6348,
+    1.7992,
+    1.7188,
+    1.7168,
+    1.6656,
+    1.8294,
+    1.7284,
+    1.7376,
+    1.7262,
+    1.6792,
+    1.7332,
+    1.7662,
+    1.8054,
+    1.9048,
+    1.8318
+  ],
+  "q_table": {
+    "normal|normal|low|ref=0": {
+      "REFER_ENDOCRINOLOGIST": 0.45034,
+      "PLATE_METHOD_DIET": 0.74284,
+      "AEROBIC_150MIN": 1.08499,
+      "RESISTANCE_TRAINING": 0.60429,
+      "SELF_MONITORING_LOG": 0.58635,
+      "MAINTAIN_ROUTINE": 0.60425
+    },
+    "normal|normal|low|ref=1": {
+      "REFER_ENDOCRINOLOGIST": 0.45426,
+      "PLATE_METHOD_DIET": 0.83096,
+      "AEROBIC_150MIN": 1.08932,
+      "RESISTANCE_TRAINING": 0.68849,
+      "SELF_MONITORING_LOG": 0.80762,
+      "MAINTAIN_ROUTINE": 0.73498
+    },
+    "normal|normal|moderate|ref=0": {
+      "REFER_ENDOCRINOLOGIST": 0.0,
+      "PLATE_METHOD_DIET": 0.0,
+      "AEROBIC_150MIN": 0.0,
+      "RESISTANCE_TRAINING": 0.0,
+      "SELF_MONITORING_LOG": 0.0,
+      "MAINTAIN_ROUTINE": 0.0
+    },
+    "normal|normal|moderate|ref=1": {
+      "REFER_ENDOCRINOLOGIST": 0.0,
+      "PLATE_METHOD_DIET": 0.0,
+      "AEROBIC_150MIN": 0.0,
+      "RESISTANCE_TRAINING": 0.0,
+      "SELF_MONITORING_LOG": 0.0,
+      "MAINTAIN_ROUTINE": 0.0
+    },
+    "normal|normal|high|ref=0": {
+      "REFER_ENDOCRINOLOGIST": 0.0,
+      "PLATE_METHOD_DIET": 0.0,
+      "AEROBIC_150MIN": 0.0,
+      "RESISTANCE_TRAINING": 0.0,
+      "SELF_MONITORING_LOG": 0.0,
+      "MAINTAIN_ROUTINE": 0.0
+    },
+    "normal|normal|high|ref=1": {
+      "REFER_ENDOCRINOLOGIST": 0.0,
+      "PLATE_METHOD_DIET": 0.0,
+      "AEROBIC_150MIN": 0.0,
+      "RESISTANCE_TRAINING": 0.0,
+      "SELF_MONITORING_LOG": 0.0,
+      "MAINTAIN_ROUTINE": 0.0
+    },
+    "normal|overweight|low|ref=0": {
+      "REFER_ENDOCRINOLOGIST": 0.47346,
+      "PLATE_METHOD_DIET": 1.01479,
+      "AEROBIC_150MIN": 1.14457,
+      "RESISTANCE_TRAINING": 0.31827,
+      "SELF_MONITORING_LOG": 0.48977,
+      "MAINTAIN_ROUTINE": 0.38811
+    },
+    "normal|overweight|low|ref=1": {
+      "REFER_ENDOCRINOLOGIST": 0.49767,
+      "PLATE_METHOD_DIET": 0.85026,
+      "AEROBIC_150MIN": 1.04276,
+      "RESISTANCE_TRAINING": 0.62345,
+      "SELF_MONITORING_LOG": 0.80622,
+      "MAINTAIN_ROUTINE": 0.77446
+    },
+    "normal|overweight|moderate|ref=0": {
+      "REFER_ENDOCRINOLOGIST": 0.51473,
+      "PLATE_METHOD_DIET": 0.75343,
+      "AEROBIC_150MIN": 1.1416,
+      "RESISTANCE_TRAINING": 0.76462,
+      "SELF_MONITORING_LOG": 0.49062,
+      "MAINTAIN_ROUTINE": 0.60441
+    },
+    "normal|overweight|moderate|ref=1": {
+      "REFER_ENDOCRINOLOGIST": 0.66818,
+      "PLATE_METHOD_DIET": 0.7905,
+      "AEROBIC_150MIN": 1.08056,
+      "RESISTANCE_TRAINING": 0.89327,
+      "SELF_MONITORING_LOG": 0.82179,
+      "MAINTAIN_ROUTINE": 0.74738
+    },
+    "normal|overweight|high|ref=0": {
+      "REFER_ENDOCRINOLOGIST": 0.55438,
+      "PLATE_METHOD_DIET": 1.12287,
+      "AEROBIC_150MIN": 0.66878,
+      "RESISTANCE_TRAINING": 0.75432,
+      "SELF_MONITORING_LOG": 0.67699,
+      "MAINTAIN_ROUTINE": 0.70625
+    },
+    "normal|overweight|high|ref=1": {
+      "REFER_ENDOCRINOLOGIST": 0.54506,
+      "PLATE_METHOD_DIET": 1.22561,
+      "AEROBIC_150MIN": 0.71211,
+      "RESISTANCE_TRAINING": 0.71854,
+      "SELF_MONITORING_LOG": 0.71118,
+      "MAINTAIN_ROUTINE": 0.64588
+    },
+    "normal|obese|low|ref=0": {
+      "REFER_ENDOCRINOLOGIST": 0.41644,
+      "PLATE_METHOD_DIET": 0.48672,
+      "AEROBIC_150MIN": 1.23206,
+      "RESISTANCE_TRAINING": 0.31069,
+      "SELF_MONITORING_LOG": 0.51982,
+      "MAINTAIN_ROUTINE": 0.37865
+    },
+    "normal|obese|low|ref=1": {
+      "REFER_ENDOCRINOLOGIST": 0.49078,
+      "PLATE_METHOD_DIET": 0.85579,
+      "AEROBIC_150MIN": 1.24953,
+      "RESISTANCE_TRAINING": 0.55734,
+      "SELF_MONITORING_LOG": 0.76562,
+      "MAINTAIN_ROUTINE": 0.66991
+    },
+    "normal|obese|moderate|ref=0": {
+      "REFER_ENDOCRINOLOGIST": 0.42339,
+      "PLATE_METHOD_DIET": 0.74892,
+      "AEROBIC_150MIN": 1.02927,
+      "RESISTANCE_TRAINING": 0.36088,
+      "SELF_MONITORING_LOG": 0.62147,
+      "MAINTAIN_ROUTINE": 0.66357
+    },
+    "normal|obese|moderate|ref=1": {
+      "REFER_ENDOCRINOLOGIST": 0.41799,
+      "PLATE_METHOD_DIET": 0.9632,
+      "AEROBIC_150MIN": 1.00943,
+      "RESISTANCE_TRAINING": 0.79191,
+      "SELF_MONITORING_LOG": 0.85536,
+      "MAINTAIN_ROUTINE": 0.77269
+    },
+    "normal|obese|high|ref=0": {
+      "REFER_ENDOCRINOLOGIST": 0.55413,
+      "PLATE_METHOD_DIET": 0.95812,
+      "AEROBIC_150MIN": 0.64571,
+      "RESISTANCE_TRAINING": 0.65445,
+      "SELF_MONITORING_LOG": 0.61771,
+      "MAINTAIN_ROUTINE": 0.58335
+    },
+    "normal|obese|high|ref=1": {
+      "REFER_ENDOCRINOLOGIST": 0.57531,
+      "PLATE_METHOD_DIET": 1.04954,
+      "AEROBIC_150MIN": 0.68933,
+      "RESISTANCE_TRAINING": 0.68993,
+      "SELF_MONITORING_LOG": 0.68933,
+      "MAINTAIN_ROUTINE": 0.61662
+    },
+    "prediabetes|normal|low|ref=0": {
+      "REFER_ENDOCRINOLOGIST": 0.83026,
+      "PLATE_METHOD_DIET": 0.93783,
+      "AEROBIC_150MIN": 1.31172,
+      "RESISTANCE_TRAINING": 0.91037,
+      "SELF_MONITORING_LOG": 0.82765,
+      "MAINTAIN_ROUTINE": 0.85798
+    },
+    "prediabetes|normal|low|ref=1": {
+      "REFER_ENDOCRINOLOGIST": 0.74754,
+      "PLATE_METHOD_DIET": 1.20334,
+      "AEROBIC_150MIN": 1.40434,
+      "RESISTANCE_TRAINING": 1.08023,
+      "SELF_MONITORING_LOG": 1.14946,
+      "MAINTAIN_ROUTINE": 0.85367
+    },
+    "prediabetes|normal|moderate|ref=0": {
+      "REFER_ENDOCRINOLOGIST": 1.33434,
+      "PLATE_METHOD_DIET": 1.17959,
+      "AEROBIC_150MIN": 1.13604,
+      "RESISTANCE_TRAINING": 0.9849,
+      "SELF_MONITORING_LOG": 1.01596,
+      "MAINTAIN_ROUTINE": 1.02862
+    },
+    "prediabetes|normal|moderate|ref=1": {
+      "REFER_ENDOCRINOLOGIST": 0.98297,
+      "PLATE_METHOD_DIET": 1.27647,
+      "AEROBIC_150MIN": 1.53734,
+      "RESISTANCE_TRAINING": 1.25651,
+      "SELF_MONITORING_LOG": 1.25774,
+      "MAINTAIN_ROUTINE": 1.22813
+    },
+    "prediabetes|normal|high|ref=0": {
+      "REFER_ENDOCRINOLOGIST": 1.31863,
+      "PLATE_METHOD_DIET": 1.07363,
+      "AEROBIC_150MIN": 1.16247,
+      "RESISTANCE_TRAINING": 0.87081,
+      "SELF_MONITORING_LOG": 0.93399,
+      "MAINTAIN_ROUTINE": 0.64965
+    },
+    "prediabetes|normal|high|ref=1": {
+      "REFER_ENDOCRINOLOGIST": 0.89772,
+      "PLATE_METHOD_DIET": 1.07285,
+      "AEROBIC_150MIN": 1.47742,
+      "RESISTANCE_TRAINING": 1.11926,
+      "SELF_MONITORING_LOG": 1.07562,
+      "MAINTAIN_ROUTINE": 1.09884
+    },
+    "prediabetes|overweight|low|ref=0": {
+      "REFER_ENDOCRINOLOGIST": 0.76607,
+      "PLATE_METHOD_DIET": 1.57368,
+      "AEROBIC_150MIN": 1.14961,
+      "RESISTANCE_TRAINING": 0.56637,
+      "SELF_MONITORING_LOG": 1.17682,
+      "MAINTAIN_ROUTINE": 0.72894
+    },
+    "prediabetes|overweight|low|ref=1": {
+      "REFER_ENDOCRINOLOGIST": 0.89556,
+      "PLATE_METHOD_DIET": 1.24092,
+      "AEROBIC_150MIN": 1.65229,
+      "RESISTANCE_TRAINING": 0.86307,
+      "SELF_MONITORING_LOG": 0.99606,
+      "MAINTAIN_ROUTINE": 0.83028
+    },
+    "prediabetes|overweight|moderate|ref=0": {
+      "REFER_ENDOCRINOLOGIST": 1.42521,
+      "PLATE_METHOD_DIET": 0.94986,
+      "AEROBIC_150MIN": 0.90362,
+      "RESISTANCE_TRAINING": 0.706,
+      "SELF_MONITORING_LOG": 0.69386,
+      "MAINTAIN_ROUTINE": 0.34737
+    },
+    "prediabetes|overweight|moderate|ref=1": {
+      "REFER_ENDOCRINOLOGIST": 1.05946,
+      "PLATE_METHOD_DIET": 0.99987,
+      "AEROBIC_150MIN": 1.62922,
+      "RESISTANCE_TRAINING": 1.21334,
+      "SELF_MONITORING_LOG": 1.08039,
+      "MAINTAIN_ROUTINE": 1.07452
+    },
+    "prediabetes|overweight|high|ref=0": {
+      "REFER_ENDOCRINOLOGIST": 1.0717,
+      "PLATE_METHOD_DIET": 1.15027,
+      "AEROBIC_150MIN": 1.15795,
+      "RESISTANCE_TRAINING": 1.72692,
+      "SELF_MONITORING_LOG": 0.72784,
+      "MAINTAIN_ROUTINE": 0.6862
+    },
+    "prediabetes|overweight|high|ref=1": {
+      "REFER_ENDOCRINOLOGIST": 0.94667,
+      "PLATE_METHOD_DIET": 1.21636,
+      "AEROBIC_150MIN": 1.08781,
+      "RESISTANCE_TRAINING": 1.35458,
+      "SELF_MONITORING_LOG": 1.20844,
+      "MAINTAIN_ROUTINE": 1.04265
+    },
+    "prediabetes|obese|low|ref=0": {
+      "REFER_ENDOCRINOLOGIST": 0.9493,
+      "PLATE_METHOD_DIET": 0.5493,
+      "AEROBIC_150MIN": 1.60479,
+      "RESISTANCE_TRAINING": 0.62815,
+      "SELF_MONITORING_LOG": 0.50554,
+      "MAINTAIN_ROUTINE": 0.23443
+    },
+    "prediabetes|obese|low|ref=1": {
+      "REFER_ENDOCRINOLOGIST": 0.76158,
+      "PLATE_METHOD_DIET": 1.33788,
+      "AEROBIC_150MIN": 1.62998,
+      "RESISTANCE_TRAINING": 0.86845,
+      "SELF_MONITORING_LOG": 1.00766,
+      "MAINTAIN_ROUTINE": 0.61704
+    },
+    "prediabetes|obese|moderate|ref=0": {
+      "REFER_ENDOCRINOLOGIST": 1.53847,
+      "PLATE_METHOD_DIET": 0.75457,
+      "AEROBIC_150MIN": 0.40888,
+      "RESISTANCE_TRAINING": 0.90083,
+      "SELF_MONITORING_LOG": 0.36393,
+      "MAINTAIN_ROUTINE": 0.46905
+    },
+    "prediabetes|obese|moderate|ref=1": {
+      "REFER_ENDOCRINOLOGIST": 1.01518,
+      "PLATE_METHOD_DIET": 1.73984,
+      "AEROBIC_150MIN": 1.38283,
+      "RESISTANCE_TRAINING": 1.34052,
+      "SELF_MONITORING_LOG": 1.3009,
+      "MAINTAIN_ROUTINE": 1.28671
+    },
+    "prediabetes|obese|high|ref=0": {
+      "REFER_ENDOCRINOLOGIST": 1.2813,
+      "PLATE_METHOD_DIET": 0.33751,
+      "AEROBIC_150MIN": 0.63028,
+      "RESISTANCE_TRAINING": 0.45848,
+      "SELF_MONITORING_LOG": 0.70439,
+      "MAINTAIN_ROUTINE": 0.4566
+    },
+    "prediabetes|obese|high|ref=1": {
+      "REFER_ENDOCRINOLOGIST": 1.03532,
+      "PLATE_METHOD_DIET": 1.10997,
+      "AEROBIC_150MIN": 1.19679,
+      "RESISTANCE_TRAINING": 1.42239,
+      "SELF_MONITORING_LOG": 1.18484,
+      "MAINTAIN_ROUTINE": 1.17256
+    },
+    "diabetes_range|normal|low|ref=0": {
+      "REFER_ENDOCRINOLOGIST": 2.04989,
+      "PLATE_METHOD_DIET": 1.24556,
+      "AEROBIC_150MIN": 0.72753,
+      "RESISTANCE_TRAINING": 1.08548,
+      "SELF_MONITORING_LOG": 1.31838,
+      "MAINTAIN_ROUTINE": 1.03179
+    },
+    "diabetes_range|normal|low|ref=1": {
+      "REFER_ENDOCRINOLOGIST": 0.79638,
+      "PLATE_METHOD_DIET": 0.91262,
+      "AEROBIC_150MIN": 1.4313,
+      "RESISTANCE_TRAINING": 0.81958,
+      "SELF_MONITORING_LOG": 0.93226,
+      "MAINTAIN_ROUTINE": 0.8412
+    },
+    "diabetes_range|normal|moderate|ref=0": {
+      "REFER_ENDOCRINOLOGIST": 2.07602,
+      "PLATE_METHOD_DIET": 0.97516,
+      "AEROBIC_150MIN": 1.18649,
+      "RESISTANCE_TRAINING": 0.83308,
+      "SELF_MONITORING_LOG": 0.9685,
+      "MAINTAIN_ROUTINE": 0.78482
+    },
+    "diabetes_range|normal|moderate|ref=1": {
+      "REFER_ENDOCRINOLOGIST": 0.75525,
+      "PLATE_METHOD_DIET": 0.97393,
+      "AEROBIC_150MIN": 1.42245,
+      "RESISTANCE_TRAINING": 0.83991,
+      "SELF_MONITORING_LOG": 0.93514,
+      "MAINTAIN_ROUTINE": 0.83429
+    },
+    "diabetes_range|normal|high|ref=0": {
+      "REFER_ENDOCRINOLOGIST": 1.91105,
+      "PLATE_METHOD_DIET": 1.00782,
+      "AEROBIC_150MIN": 0.74966,
+      "RESISTANCE_TRAINING": 0.57566,
+      "SELF_MONITORING_LOG": 1.01785,
+      "MAINTAIN_ROUTINE": 0.75256
+    },
+    "diabetes_range|normal|high|ref=1": {
+      "REFER_ENDOCRINOLOGIST": 0.557,
+      "PLATE_METHOD_DIET": 0.56706,
+      "AEROBIC_150MIN": 0.56494,
+      "RESISTANCE_TRAINING": 0.56526,
+      "SELF_MONITORING_LOG": 0.55921,
+      "MAINTAIN_ROUTINE": 0.54948
+    },
+    "diabetes_range|overweight|low|ref=0": {
+      "REFER_ENDOCRINOLOGIST": 2.16642,
+      "PLATE_METHOD_DIET": 0.42974,
+      "AEROBIC_150MIN": 0.68934,
+      "RESISTANCE_TRAINING": 0.61307,
+      "SELF_MONITORING_LOG": 0.81805,
+      "MAINTAIN_ROUTINE": 0.29538
+    },
+    "diabetes_range|overweight|low|ref=1": {
+      "REFER_ENDOCRINOLOGIST": 1.08131,
+      "PLATE_METHOD_DIET": 1.7251,
+      "AEROBIC_150MIN": 1.25748,
+      "RESISTANCE_TRAINING": 1.11658,
+      "SELF_MONITORING_LOG": 1.25361,
+      "MAINTAIN_ROUTINE": 1.23605
+    },
+    "diabetes_range|overweight|moderate|ref=0": {
+      "REFER_ENDOCRINOLOGIST": 2.13115,
+      "PLATE_METHOD_DIET": 1.10906,
+      "AEROBIC_150MIN": 1.54263,
+      "RESISTANCE_TRAINING": 1.19326,
+      "SELF_MONITORING_LOG": 1.49764,
+      "MAINTAIN_ROUTINE": 1.05508
+    },
+    "diabetes_range|overweight|moderate|ref=1": {
+      "REFER_ENDOCRINOLOGIST": 0.97929,
+      "PLATE_METHOD_DIET": 1.42776,
+      "AEROBIC_150MIN": 1.05081,
+      "RESISTANCE_TRAINING": 1.06519,
+      "SELF_MONITORING_LOG": 1.06476,
+      "MAINTAIN_ROUTINE": 1.08073
+    },
+    "diabetes_range|overweight|high|ref=0": {
+      "REFER_ENDOCRINOLOGIST": 2.0423,
+      "PLATE_METHOD_DIET": 1.024,
+      "AEROBIC_150MIN": 0.98681,
+      "RESISTANCE_TRAINING": 0.24957,
+      "SELF_MONITORING_LOG": 1.03044,
+      "MAINTAIN_ROUTINE": 0.9636
+    },
+    "diabetes_range|overweight|high|ref=1": {
+      "REFER_ENDOCRINOLOGIST": 0.73499,
+      "PLATE_METHOD_DIET": 1.1688,
+      "AEROBIC_150MIN": 0.81775,
+      "RESISTANCE_TRAINING": 0.82193,
+      "SELF_MONITORING_LOG": 0.87356,
+      "MAINTAIN_ROUTINE": 0.81664
+    },
+    "diabetes_range|obese|low|ref=0": {
+      "REFER_ENDOCRINOLOGIST": 2.35089,
+      "PLATE_METHOD_DIET": 1.05323,
+      "AEROBIC_150MIN": 1.09509,
+      "RESISTANCE_TRAINING": 0.3536,
+      "SELF_MONITORING_LOG": 0.83318,
+      "MAINTAIN_ROUTINE": 0.71391
+    },
+    "diabetes_range|obese|low|ref=1": {
+      "REFER_ENDOCRINOLOGIST": 1.08721,
+      "PLATE_METHOD_DIET": 1.45385,
+      "AEROBIC_150MIN": 1.66354,
+      "RESISTANCE_TRAINING": 1.24116,
+      "SELF_MONITORING_LOG": 1.24761,
+      "MAINTAIN_ROUTINE": 1.17457
+    },
+    "diabetes_range|obese|moderate|ref=0": {
+      "REFER_ENDOCRINOLOGIST": 2.33956,
+      "PLATE_METHOD_DIET": 1.07514,
+      "AEROBIC_150MIN": 0.9169,
+      "RESISTANCE_TRAINING": 0.77544,
+      "SELF_MONITORING_LOG": 0.50088,
+      "MAINTAIN_ROUTINE": 0.79905
+    },
+    "diabetes_range|obese|moderate|ref=1": {
+      "REFER_ENDOCRINOLOGIST": 1.12216,
+      "PLATE_METHOD_DIET": 1.36008,
+      "AEROBIC_150MIN": 1.75904,
+      "RESISTANCE_TRAINING": 1.38185,
+      "SELF_MONITORING_LOG": 1.38715,
+      "MAINTAIN_ROUTINE": 1.2809
+    },
+    "diabetes_range|obese|high|ref=0": {
+      "REFER_ENDOCRINOLOGIST": 2.23224,
+      "PLATE_METHOD_DIET": 1.03023,
+      "AEROBIC_150MIN": 1.00786,
+      "RESISTANCE_TRAINING": 1.12952,
+      "SELF_MONITORING_LOG": 1.22882,
+      "MAINTAIN_ROUTINE": 0.83992
+    },
+    "diabetes_range|obese|high|ref=1": {
+      "REFER_ENDOCRINOLOGIST": 0.99812,
+      "PLATE_METHOD_DIET": 1.53831,
+      "AEROBIC_150MIN": 1.2556,
+      "RESISTANCE_TRAINING": 1.07242,
+      "SELF_MONITORING_LOG": 1.07392,
+      "MAINTAIN_ROUTINE": 1.06489
+    }
+  }
+}

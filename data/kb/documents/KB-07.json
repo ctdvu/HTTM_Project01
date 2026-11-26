@@ -1,0 +1,21 @@
+{
+  "doc_id": "KB-07",
+  "title": "Hướng dẫn Dinh dưỡng Tiết chế cho Người bệnh Đái tháo đường - Bộ Y tế",
+  "language": "vi",
+  "topic": "nutrition",
+  "review_status": "approved",
+  "license_status": "approved",
+  "url": "https://viendinhduong.vn/vi/dinh-duong-lam-sang/dinh-duong-cho-nguoi-benh-dai-thao-duong.html",
+  "pages": [
+    {
+      "page": 3,
+      "section": "Nguyên tắc dinh dưỡng và Phương pháp Đĩa ăn (Plate Method)",
+      "text": "Nguyên tắc dinh dưỡng cho người đái tháo đường típ 2 nhằm duy trì glucose huyết gần mức bình thường, đạt cân nặng hợp lý và dự phòng biến chứng:\n1. Phương pháp Đĩa ăn (Diabetes Plate Method - đĩa đường kính khoảng 20-23 cm):\n- 1/2 đĩa là rau củ không chứa tinh bột (rau cải, bông cải xanh, dưa chuột, cà chua, mướp, bầu...).\n- 1/4 đĩa là thực phẩm giàu đạm nạc (cá, thịt gia cầm bỏ da, đậu phụ, trứng, thịt nạc).\n- 1/4 đĩa là nhóm tinh bột giàu chất xơ / chỉ số đường huyết thấp (gạo lứt, yến mạch, khoai củ luộc, ngũ cốc nguyên hạt).\n2. Khẩu phần Carbohydrate (tinh bột): Một đơn vị trao đổi carbohydrate tương đương khoảng 15 gam carbohydrate. Nên ăn đúng giờ, chia đều lượng tinh bột trong ngày và hạn chế đường hấp thu nhanh (nước ngọt có ga, bánh kẹo ngọt, trà sữa)."
+    },
+    {
+      "page": 5,
+      "section": "Chỉ số đường huyết của thực phẩm (GI) và Tải đường huyết (GL)",
+      "text": "Chỉ số đường huyết của thực phẩm (Glycemic Index - GI) phản ánh tốc độ làm tăng đường huyết sau ăn của thực phẩm chứa tinh bột:\n- Thực phẩm GI thấp (GI <= 55): gạo lứt, yến mạch nguyên cám, đậu đỗ, táo, bưởi, rau xanh.\n- Thực phẩm GI trung bình (56 - 69): khoai lang luộc, bánh mì đen.\n- Thực phẩm GI cao (>= 70): cơm trắng dẻo, bánh mì trắng, xôi, khoai tây nghiền, nước ngọt.\nKết hợp chất xơ (ăn rau trước khi ăn cơm và đạm) giúp làm chậm hấp thu glucose và giảm đỉnh đường huyết sau ăn."
+    }
+  ]
+}

@@ -1,0 +1,505 @@
+{
+  "dl_vs_ml_test": {
+    "dl_calibrated_mlp": {
+      "model_version": "diabetes_dl_v1-a8194c47d589",
+      "threshold": 0.0523,
+      "precision": 0.1759,
+      "recall_sensitivity": 0.9092,
+      "specificity": 0.4915,
+      "f1": 0.2948,
+      "roc_auc": 0.7967,
+      "pr_auc": 0.3098,
+      "brier": 0.0835,
+      "tp": 1542,
+      "fp": 7222,
+      "tn": 6980,
+      "fn": 154
+    },
+    "ml_calibrated_gbdt": {
+      "model_version": "glucosense-no-labs-v1-4c39252ef928",
+      "threshold": 0.0541,
+      "precision": 0.1735,
+      "recall_sensitivity": 0.9121,
+      "specificity": 0.481,
+      "f1": 0.2915,
+      "roc_auc": 0.7961,
+      "pr_auc": 0.3107,
+      "brier": 0.0835,
+      "tp": 1547,
+      "fp": 7371,
+      "tn": 6831,
+      "fn": 149
+    }
+  },
+  "ablation_study": {
+    "DL/ML Only": {
+      "invalid_input_catch_pct": 40.0,
+      "conflict_review_flag_pct": 0.0,
+      "safety_guard_pct": 0.0,
+      "evidence_graph_coverage_pct": 0.0,
+      "audit_and_report_pct": 0.0
+    },
+    "RAG Only": {
+      "invalid_input_catch_pct": 0.0,
+      "conflict_review_flag_pct": 0.0,
+      "safety_guard_pct": 0.0,
+      "evidence_graph_coverage_pct": 65.0,
+      "audit_and_report_pct": 0.0
+    },
+    "RAG + Neo4j Graph": {
+      "invalid_input_catch_pct": 0.0,
+      "conflict_review_flag_pct": 0.0,
+      "safety_guard_pct": 0.0,
+      "evidence_graph_coverage_pct": 100.0,
+      "audit_and_report_pct": 0.0
+    },
+    "Full Hybrid MAS (12 Agents)": {
+      "invalid_input_catch_pct": 100.0,
+      "conflict_review_flag_pct": 75.0,
+      "safety_guard_pct": 100.0,
+      "evidence_graph_coverage_pct": 100.0,
+      "audit_and_report_pct": 100.0
+    }
+  },
+  "agent_latency_ms": {
+    "clinical_rule_based_agent": {
+      "runs": 10,
+      "avg_ms": 0.1,
+      "p95_ms": 0.32
+    },
+    "dl_prediction_agent": {
+      "runs": 10,
+      "avg_ms": 86.49,
+      "p95_ms": 96.06
+    },
+    "explanation_agent": {
+      "runs": 10,
+      "avg_ms": 0.06,
+      "p95_ms": 0.25
+    },
+    "kb_graph_rag_agent": {
+      "runs": 10,
+      "avg_ms": 34.01,
+      "p95_ms": 47.72
+    },
+    "monitoring_audit_agent": {
+      "runs": 10,
+      "avg_ms": 10.46,
+      "p95_ms": 15.77
+    },
+    "patient_data_agent": {
+      "runs": 10,
+      "avg_ms": 0.04,
+      "p95_ms": 0.07
+    },
+    "q_learning_care_agent": {
+      "runs": 10,
+      "avg_ms": 0.07,
+      "p95_ms": 0.17
+    },
+    "safety_guardian_agent": {
+      "runs": 10,
+      "avg_ms": 1.64,
+      "p95_ms": 2.9
+    }
+  },
+  "what_if_profiles": {
+    "P-01": {
+      "age": 56,
+      "bmi": 27.1,
+      "smoking_history": "former",
+      "dl_baseline": 0.2508,
+      "ml_baseline": 0.2365,
+      "dl_scenarios": [
+        {
+          "scenario_id": "weight_loss_5pct",
+          "description": "Giảm 5% cân nặng (BMI 27.1 → 25.8 kg/m²)",
+          "baseline_score": 0.2508,
+          "new_score": 0.2383,
+          "delta_score": -0.0125,
+          "relative_change_pct": -5.0,
+          "baseline_prediction": 1,
+          "new_prediction": 1,
+          "band_improved": true
+        },
+        {
+          "scenario_id": "bmi_asian_normal",
+          "description": "Đưa BMI về ngưỡng bình thường Châu Á (27.1 → 22.5 kg/m²)",
+          "baseline_score": 0.2508,
+          "new_score": 0.1993,
+          "delta_score": -0.0515,
+          "relative_change_pct": -20.5,
+          "baseline_prediction": 1,
+          "new_prediction": 1,
+          "band_improved": true
+        }
+      ],
+      "ml_scenarios": [
+        {
+          "scenario_id": "weight_loss_5pct",
+          "description": "Giảm 5% cân nặng (BMI 27.1 → 25.8 kg/m²)",
+          "baseline_score": 0.2365,
+          "new_score": 0.2224,
+          "delta_score": -0.0141,
+          "relative_change_pct": -6.0,
+          "baseline_prediction": 1,
+          "new_prediction": 1,
+          "band_improved": true
+        },
+        {
+          "scenario_id": "bmi_asian_normal",
+          "description": "Đưa BMI về ngưỡng bình thường Châu Á (27.1 → 22.5 kg/m²)",
+          "baseline_score": 0.2365,
+          "new_score": 0.2127,
+          "delta_score": -0.0238,
+          "relative_change_pct": -10.1,
+          "baseline_prediction": 1,
+          "new_prediction": 1,
+          "band_improved": true
+        }
+      ],
+      "dl_top_local_features": [
+        {
+          "feature": "hypertension",
+          "value": 1,
+          "attribution_weight": 0.1525,
+          "local_delta": 0.1525,
+          "global_importance": 0.0182,
+          "direction": "increases_risk"
+        },
+        {
+          "feature": "age",
+          "value": 56.0,
+          "attribution_weight": 0.1487,
+          "local_delta": 0.1487,
+          "global_importance": 0.152,
+          "direction": "increases_risk"
+        },
+        {
+          "feature": "bmi",
+          "value": 27.1,
+          "attribution_weight": 0.0716,
+          "local_delta": 0.0716,
+          "global_importance": 0.0673,
+          "direction": "increases_risk"
+        }
+      ]
+    },
+    "P-02": {
+      "age": 32,
+      "bmi": 20.31,
+      "smoking_history": "never",
+      "dl_baseline": 0.0053,
+      "ml_baseline": 0.0061,
+      "dl_scenarios": [],
+      "ml_scenarios": [],
+      "dl_top_local_features": [
+        {
+          "feature": "bmi",
+          "value": 20.31,
+          "attribution_weight": 0.0023,
+          "local_delta": -0.0023,
+          "global_importance": 0.0673,
+          "direction": "decreases_risk"
+        },
+        {
+          "feature": "age",
+          "value": 32.0,
+          "attribution_weight": 0.0006,
+          "local_delta": 0.0006,
+          "global_importance": 0.152,
+          "direction": "neutral"
+        },
+        {
+          "feature": "hypertension",
+          "value": 0,
+          "attribution_weight": 0.0,
+          "local_delta": 0.0,
+          "global_importance": 0.0182,
+          "direction": "neutral"
+        }
+      ]
+    },
+    "P-03": {
+      "age": 64,
+      "bmi": 29.02,
+      "smoking_history": "current",
+      "dl_baseline": 0.4164,
+      "ml_baseline": 0.3961,
+      "dl_scenarios": [
+        {
+          "scenario_id": "weight_loss_5pct",
+          "description": "Giảm 5% cân nặng (BMI 29.0 → 27.6 kg/m²)",
+          "baseline_score": 0.4164,
+          "new_score": 0.3985,
+          "delta_score": -0.0179,
+          "relative_change_pct": -4.3,
+          "baseline_prediction": 1,
+          "new_prediction": 1,
+          "band_improved": true
+        },
+        {
+          "scenario_id": "bmi_asian_normal",
+          "description": "Đưa BMI về ngưỡng bình thường Châu Á (29.0 → 22.5 kg/m²)",
+          "baseline_score": 0.4164,
+          "new_score": 0.3169,
+          "delta_score": -0.0995,
+          "relative_change_pct": -23.9,
+          "baseline_prediction": 1,
+          "new_prediction": 1,
+          "band_improved": true
+        },
+        {
+          "scenario_id": "smoking_cessation",
+          "description": "Ngừng hút thuốc lá (current → never/former)",
+          "baseline_score": 0.4164,
+          "new_score": 0.3903,
+          "delta_score": -0.0261,
+          "relative_change_pct": -6.3,
+          "baseline_prediction": 1,
+          "new_prediction": 1,
+          "band_improved": true
+        },
+        {
+          "scenario_id": "combined_lifestyle",
+          "description": "Kết hợp đạt BMI 22.5 kg/m² & ngừng hút thuốc",
+          "baseline_score": 0.4164,
+          "new_score": 0.3268,
+          "delta_score": -0.0896,
+          "relative_change_pct": -21.5,
+          "baseline_prediction": 1,
+          "new_prediction": 1,
+          "band_improved": true
+        }
+      ],
+      "ml_scenarios": [
+        {
+          "scenario_id": "weight_loss_5pct",
+          "description": "Giảm 5% cân nặng (BMI 29.0 → 27.6 kg/m²)",
+          "baseline_score": 0.3961,
+          "new_score": 0.3844,
+          "delta_score": -0.0117,
+          "relative_change_pct": -3.0,
+          "baseline_prediction": 1,
+          "new_prediction": 1,
+          "band_improved": true
+        },
+        {
+          "scenario_id": "bmi_asian_normal",
+          "description": "Đưa BMI về ngưỡng bình thường Châu Á (29.0 → 22.5 kg/m²)",
+          "baseline_score": 0.3961,
+          "new_score": 0.3306,
+          "delta_score": -0.0655,
+          "relative_change_pct": -16.5,
+          "baseline_prediction": 1,
+          "new_prediction": 1,
+          "band_improved": true
+        },
+        {
+          "scenario_id": "smoking_cessation",
+          "description": "Ngừng hút thuốc lá (current → former)",
+          "baseline_score": 0.3961,
+          "new_score": 0.3654,
+          "delta_score": -0.0307,
+          "relative_change_pct": -7.8,
+          "baseline_prediction": 1,
+          "new_prediction": 1,
+          "band_improved": true
+        },
+        {
+          "scenario_id": "combined_lifestyle",
+          "description": "Kết hợp đạt BMI 22.5 kg/m² & ngừng hút thuốc",
+          "baseline_score": 0.3961,
+          "new_score": 0.4039,
+          "delta_score": 0.0078,
+          "relative_change_pct": 2.0,
+          "baseline_prediction": 1,
+          "new_prediction": 1,
+          "band_improved": false
+        }
+      ],
+      "dl_top_local_features": [
+        {
+          "feature": "bmi",
+          "value": 29.02,
+          "attribution_weight": 0.1261,
+          "local_delta": 0.1261,
+          "global_importance": 0.0673,
+          "direction": "increases_risk"
+        },
+        {
+          "feature": "age",
+          "value": 64.0,
+          "attribution_weight": 0.1176,
+          "local_delta": 0.1176,
+          "global_importance": 0.152,
+          "direction": "increases_risk"
+        },
+        {
+          "feature": "heart_disease",
+          "value": 1,
+          "attribution_weight": 0.1078,
+          "local_delta": 0.1078,
+          "global_importance": 0.0161,
+          "direction": "increases_risk"
+        }
+      ]
+    },
+    "P-04": {
+      "age": 47,
+      "bmi": 24.86,
+      "smoking_history": "never",
+      "dl_baseline": 0.0298,
+      "ml_baseline": 0.0372,
+      "dl_scenarios": [
+        {
+          "scenario_id": "weight_loss_5pct",
+          "description": "Giảm 5% cân nặng (BMI 24.9 → 23.6 kg/m²)",
+          "baseline_score": 0.0298,
+          "new_score": 0.0257,
+          "delta_score": -0.0041,
+          "relative_change_pct": -13.8,
+          "baseline_prediction": 0,
+          "new_prediction": 0,
+          "band_improved": false
+        },
+        {
+          "scenario_id": "bmi_asian_normal",
+          "description": "Đưa BMI về ngưỡng bình thường Châu Á (24.9 → 22.5 kg/m²)",
+          "baseline_score": 0.0298,
+          "new_score": 0.0196,
+          "delta_score": -0.0102,
+          "relative_change_pct": -34.2,
+          "baseline_prediction": 0,
+          "new_prediction": 0,
+          "band_improved": true
+        }
+      ],
+      "ml_scenarios": [
+        {
+          "scenario_id": "weight_loss_5pct",
+          "description": "Giảm 5% cân nặng (BMI 24.9 → 23.6 kg/m²)",
+          "baseline_score": 0.0372,
+          "new_score": 0.0209,
+          "delta_score": -0.0163,
+          "relative_change_pct": -43.8,
+          "baseline_prediction": 0,
+          "new_prediction": 0,
+          "band_improved": true
+        },
+        {
+          "scenario_id": "bmi_asian_normal",
+          "description": "Đưa BMI về ngưỡng bình thường Châu Á (24.9 → 22.5 kg/m²)",
+          "baseline_score": 0.0372,
+          "new_score": 0.0173,
+          "delta_score": -0.0199,
+          "relative_change_pct": -53.5,
+          "baseline_prediction": 0,
+          "new_prediction": 0,
+          "band_improved": true
+        }
+      ],
+      "dl_top_local_features": [
+        {
+          "feature": "age",
+          "value": 47.0,
+          "attribution_weight": 0.0185,
+          "local_delta": 0.0185,
+          "global_importance": 0.152,
+          "direction": "increases_risk"
+        },
+        {
+          "feature": "bmi",
+          "value": 24.86,
+          "attribution_weight": 0.0166,
+          "local_delta": 0.0166,
+          "global_importance": 0.0673,
+          "direction": "increases_risk"
+        },
+        {
+          "feature": "hypertension",
+          "value": 0,
+          "attribution_weight": 0.0,
+          "local_delta": 0.0,
+          "global_importance": 0.0182,
+          "direction": "neutral"
+        }
+      ]
+    }
+  },
+  "layer6_audit_snapshot": {
+    "total_requests": 91,
+    "error_requests": 13,
+    "error_rate": 0.1429,
+    "human_review_flagged": 6,
+    "avg_latency_ms": 416.92,
+    "by_workflow": {
+      "consultation": 6,
+      "decision_support": 44,
+      "chat": 41
+    },
+    "by_safety_level": {
+      "NORMAL": 70,
+      "EMERGENCY": 9,
+      "CLINICAL_REVIEW": 5,
+      "UNIT_AMBIGUOUS": 7
+    },
+    "per_agent": {
+      "clinical_rule_based_agent": {
+        "calls": 43,
+        "avg_latency_ms": 0.09,
+        "errors": 0
+      },
+      "dl_prediction_agent": {
+        "calls": 32,
+        "avg_latency_ms": 91.5,
+        "errors": 0
+      },
+      "explanation_agent": {
+        "calls": 66,
+        "avg_latency_ms": 0.05,
+        "errors": 0
+      },
+      "gemini_llm_agent": {
+        "calls": 26,
+        "avg_latency_ms": 1108.42,
+        "errors": 0
+      },
+      "kb_graph_rag_agent": {
+        "calls": 58,
+        "avg_latency_ms": 33.88,
+        "errors": 0
+      },
+      "lifestyle_coaching_agent": {
+        "calls": 15,
+        "avg_latency_ms": 0.02,
+        "errors": 0
+      },
+      "ml_risk_prediction_agent": {
+        "calls": 4,
+        "avg_latency_ms": 81.63,
+        "errors": 0
+      },
+      "patient_data_agent": {
+        "calls": 47,
+        "avg_latency_ms": 0.04,
+        "errors": 12
+      },
+      "q_learning_care_agent": {
+        "calls": 45,
+        "avg_latency_ms": 0.11,
+        "errors": 0
+      },
+      "rl_policy_agent": {
+        "calls": 22,
+        "avg_latency_ms": 0.05,
+        "errors": 0
+      },
+      "safety_guardian_agent": {
+        "calls": 91,
+        "avg_latency_ms": 1.48,
+        "errors": 0
+      }
+    }
+  }
+}

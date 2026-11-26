@@ -1,0 +1,16 @@
+{
+  "doc_id": "KB-13",
+  "title": "CDC Diabetes Meal Planning & Carbohydrate Counting Guide",
+  "language": "en",
+  "topic": "nutrition",
+  "review_status": "approved",
+  "license_status": "approved",
+  "url": "https://www.cdc.gov/diabetes/healthy-eating/diabetes-meal-planning.html",
+  "pages": [
+    {
+      "page": 1,
+      "section": "Plate Method and Carbohydrate Servings",
+      "text": "The Plate Method is a simple visual way to plan balanced diabetes-friendly meals without complex weighing: fill half of a 9-inch plate with non-starchy vegetables, one quarter with lean protein, and one quarter with quality carbohydrate foods. In carbohydrate counting, one standard carbohydrate choice (or serving) equals approximately 15 grams of carbohydrate."
+    }
+  ]
+}

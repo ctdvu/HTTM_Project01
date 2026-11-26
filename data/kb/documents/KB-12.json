@@ -1,0 +1,16 @@
+{
+  "doc_id": "KB-12",
+  "title": "HEARTS-D: Diagnosis and Management of Type 2 Diabetes (WHO)",
+  "language": "en",
+  "topic": "diagnosis_management",
+  "review_status": "approved",
+  "license_status": "approved",
+  "url": "https://www.who.int/publications/i/item/who-ucn-ncd-20.1",
+  "pages": [
+    {
+      "page": 14,
+      "section": "Diagnostic Thresholds and Unit Conversion for Plasma Glucose",
+      "text": "Diagnostic thresholds for diabetes mellitus in non-pregnant adults are: Fasting plasma glucose >= 7.0 mmol/L (126 mg/dL), 2-hour post-load plasma glucose after 75g oral glucose tolerance test (OGTT) >= 11.1 mmol/L (200 mg/dL), or HbA1c >= 6.5% (48 mmol/mol). To convert glucose between mmol/L and mg/dL: 1 mmol/L equals 18 mg/dL. Because 7.0 mmol/L is 126 mg/dL while 7.0 mg/dL would represent lethal hypoglycaemia, clinical systems must never guess missing units."
+    }
+  ]
+}

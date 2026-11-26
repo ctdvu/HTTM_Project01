@@ -1,0 +1,217 @@
+{
+  "kb_version": "glucosense-kb-v1.0",
+  "total_sources": 19,
+  "approved_sources": 17,
+  "candidate_sources": 2,
+  "sources": [
+    {
+      "doc_id": "KB-01",
+      "title": "Quyết định 5481/QĐ-BYT - Hướng dẫn chẩn đoán và điều trị đái tháo đường típ 2",
+      "language": "vi",
+      "topic": "diagnosis_management",
+      "review_status": "approved",
+      "license_status": "approved",
+      "url": "https://kcb.vn/phac-do/huong-dan-chan-doan-va-dieu-tri-dai-thao-duong-tip-2.html",
+      "page_count": 5,
+      "sha256": "0fd979e823aff308117467f7f1a538d305d5f99048bc0470367d2fbabc3de499"
+    },
+    {
+      "doc_id": "KB-02",
+      "title": "Quyết định 1353/QĐ-BYT - Sửa đổi, bổ sung một số điểm của Hướng dẫn 5481/QĐ-BYT",
+      "language": "vi",
+      "topic": "diagnosis_management",
+      "review_status": "approved",
+      "license_status": "approved",
+      "url": "https://thuvienphapluat.vn/van-ban/The-thao-Y-te/Quyet-dinh-1353-QD-BYT-2021",
+      "page_count": 1,
+      "sha256": "48c0a97fa2d26d99750e8ea0016bd936a29cde19486b9ede30c5c64733a61b1e"
+    },
+    {
+      "doc_id": "KB-03",
+      "title": "Quyết định 3087/QĐ-BYT - Hướng dẫn chẩn đoán và điều trị tiền đái tháo đường",
+      "language": "vi",
+      "topic": "screening_prediabetes",
+      "review_status": "approved",
+      "license_status": "approved",
+      "url": "https://kcb.vn/phac-do/huong-dan-chan-doan-va-dieu-tri-tien-dai-thao-duong.html",
+      "page_count": 3,
+      "sha256": "6db7ee6d1c685cf50521a1a95c50d8afa0bc83c3a3621508aaf7f6b01bf7cd05"
+    },
+    {
+      "doc_id": "KB-04",
+      "title": "Quyết định 1530/QĐ-BYT - Hướng dẫn chẩn đoán và điều trị loét bàn chân do đái tháo đường",
+      "language": "vi",
+      "topic": "complications_foot",
+      "review_status": "approved",
+      "license_status": "approved",
+      "url": "https://kcb.vn/phac-do/huong-dan-chan-doan-va-dieu-tri-loet-ban-chan-do-dai-thao-duong.html",
+      "page_count": 1,
+      "sha256": "a5c57bbe47f0b1d3b133e79a878bf380323a5bfa69b9c506a6e4678d10d46119"
+    },
+    {
+      "doc_id": "KB-05",
+      "title": "Quyết định 2558/QĐ-BYT - Hướng dẫn chẩn đoán, điều trị và quản lý bệnh võng mạc đái tháo đường",
+      "language": "vi",
+      "topic": "complications_eye",
+      "review_status": "approved",
+      "license_status": "approved",
+      "url": "https://kcb.vn/phac-do/huong-dan-chan-doan-dieu-tri-va-quan-ly-benh-vong-mac-dai-thao-duong.html",
+      "page_count": 1,
+      "sha256": "22ca76cd371215acb7223075ec9f41d4390f057885d6d39933d12522d34eacdf"
+    },
+    {
+      "doc_id": "KB-06",
+      "title": "Quyết định 6064/QĐ-BYT - Hướng dẫn quốc gia dự phòng và kiểm soát đái tháo đường thai kỳ",
+      "language": "vi",
+      "topic": "gestational_diabetes",
+      "review_status": "approved",
+      "license_status": "approved",
+      "url": "https://kcb.vn/van-ban/quyet-dinh-6064-qd-byt",
+      "page_count": 1,
+      "sha256": "e0c1e7a68598e7a5d20951b6407ce54cae63ca133304a7f43a5817e8c6cdfb10"
+    },
+    {
+      "doc_id": "KB-07",
+      "title": "Hướng dẫn Dinh dưỡng Tiết chế cho Người bệnh Đái tháo đường - Bộ Y tế",
+      "language": "vi",
+      "topic": "nutrition",
+      "review_status": "approved",
+      "license_status": "approved",
+      "url": "https://viendinhduong.vn/vi/dinh-duong-lam-sang/dinh-duong-cho-nguoi-benh-dai-thao-duong.html",
+      "page_count": 2,
+      "sha256": "48517c60721e294ab356ddac394e1975f6895b544333bee59eb5a9ac7baa8c47"
+    },
+    {
+      "doc_id": "KB-08",
+      "title": "Hướng dẫn Vận động Thể lực ở Người trưởng thành mắc Đái tháo đường Típ 2",
+      "language": "vi",
+      "topic": "lifestyle_exercise",
+      "review_status": "approved",
+      "license_status": "approved",
+      "url": "https://who.int/publications/i/item/9789240015128",
+      "page_count": 1,
+      "sha256": "658ff2ffd05b1288164a2ce8bdf85aa684e123c3ea1ad7b95807cb7d404f912d"
+    },
+    {
+      "doc_id": "KB-09",
+      "title": "Hướng dẫn Tự theo dõi Đường huyết Mao mạch tại nhà (SMBG)",
+      "language": "vi",
+      "topic": "monitoring",
+      "review_status": "approved",
+      "license_status": "approved",
+      "url": "https://cdc.gov/diabetes/treatment/monitoring-blood-sugar.html",
+      "page_count": 1,
+      "sha256": "10fa67d4aab2cc9bb80193bc2237c12b287426d4a08a0db0729733f3c609bde3"
+    },
+    {
+      "doc_id": "KB-10",
+      "title": "WHO Classification of Diabetes Mellitus (2019)",
+      "language": "en",
+      "topic": "diagnosis_management",
+      "review_status": "approved",
+      "license_status": "approved",
+      "url": "https://iris.who.int/handle/10665/325182",
+      "page_count": 1,
+      "sha256": "bf492132929cc0f84e1d54af3c871dafed582aa80520c9857fc50f7f2af8ed1c"
+    },
+    {
+      "doc_id": "KB-11",
+      "title": "WHO Package of Essential Noncommunicable (PEN) Disease Interventions for Primary Health Care",
+      "language": "en",
+      "topic": "primary_care",
+      "review_status": "approved",
+      "license_status": "approved",
+      "url": "https://www.who.int/publications/i/item/9789240009226",
+      "page_count": 1,
+      "sha256": "94f476cc6e649791cadd4005f9b8ca466e4c2119ef3aecf7a11d67e969581e0b"
+    },
+    {
+      "doc_id": "KB-12",
+      "title": "HEARTS-D: Diagnosis and Management of Type 2 Diabetes (WHO)",
+      "language": "en",
+      "topic": "diagnosis_management",
+      "review_status": "approved",
+      "license_status": "approved",
+      "url": "https://www.who.int/publications/i/item/who-ucn-ncd-20.1",
+      "page_count": 1,
+      "sha256": "356f1556472d7c52c1c7b240851c61bae1cba70322a55f88fbc7236bbe175a6f"
+    },
+    {
+      "doc_id": "KB-13",
+      "title": "CDC Diabetes Meal Planning & Carbohydrate Counting Guide",
+      "language": "en",
+      "topic": "nutrition",
+      "review_status": "approved",
+      "license_status": "approved",
+      "url": "https://www.cdc.gov/diabetes/healthy-eating/diabetes-meal-planning.html",
+      "page_count": 1,
+      "sha256": "95ea211b5d4e374957c713c91ab38486487740f7c721ad6fdec13dd00906e05e"
+    },
+    {
+      "doc_id": "KB-14",
+      "title": "CDC Managing Blood Sugar and Preventing Complications",
+      "language": "en",
+      "topic": "monitoring",
+      "review_status": "approved",
+      "license_status": "approved",
+      "url": "https://www.cdc.gov/diabetes/treatment/index.html",
+      "page_count": 1,
+      "sha256": "1530ac1157d5c6c1ce222da33f8b0791a4229ce829bede9709d17f2e3dabb742"
+    },
+    {
+      "doc_id": "KB-15",
+      "title": "WHO Guideline on Healthy Diet and Physical Activity for NCD Prevention",
+      "language": "en",
+      "topic": "lifestyle_exercise",
+      "review_status": "approved",
+      "license_status": "approved",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet",
+      "page_count": 1,
+      "sha256": "2a42879f8360ca9f49f0fe34142b213efe33e2c4a3962455fd8a45652b56dfc7"
+    },
+    {
+      "doc_id": "KB-16",
+      "title": "Phân loại Chỉ số Khối cơ thể (BMI) cho Người trưởng thành Châu Á - Thái Bình Dương (WHO WPRO & Bộ Y tế)",
+      "language": "vi",
+      "topic": "anthropometry_bmi",
+      "review_status": "approved",
+      "license_status": "approved",
+      "url": "https://iris.who.int/handle/10665/206936",
+      "page_count": 1,
+      "sha256": "454bf2813a2292cd41b95361ae63e0b7e9c3393c884269d4ce14fac8bbf2513f"
+    },
+    {
+      "doc_id": "KB-17",
+      "title": "Tổng quan về bệnh đái tháo đường - BS.CKII Nguyễn Xuân Thắng (Bệnh viện Đa khoa Quốc tế Vinmec)",
+      "language": "vi",
+      "topic": "diagnosis_management",
+      "review_status": "approved",
+      "license_status": "approved",
+      "url": "https://www.vinmec.com/vie/bai-viet/tong-quan-ve-benh-dai-thao-duong-vi",
+      "page_count": 4,
+      "sha256": "86ebf4ad1e22251303baa3e7e57c7b2cfd3d31d4c3510ffb57bd8bb7ea786f41"
+    },
+    {
+      "doc_id": "KB-90",
+      "title": "ADA Standards of Care in Diabetes (Restricted License Candidate)",
+      "language": "en",
+      "topic": "restricted_guideline",
+      "review_status": "candidate",
+      "license_status": "restricted_no_redistribution",
+      "url": "https://diabetesjournals.org/care",
+      "page_count": 0,
+      "sha256": "28af7c7b850d2c5cf8f8e7dbaef02931fb5d0fc81b219e45b96827e1e1a23981"
+    },
+    {
+      "doc_id": "KB-91",
+      "title": "Bản thảo Sổ tay Điều chỉnh Liều Insulin Nội viện (Chưa duyệt cho người dùng phổ thông)",
+      "language": "vi",
+      "topic": "medication_internal",
+      "review_status": "candidate",
+      "license_status": "pending_clinical_review",
+      "url": "https://example.org/internal-draft",
+      "page_count": 0,
+      "sha256": "83f0c357d9e377e752d89639d35efb2edfc326e1c290a5cb25e0889498c7ae5a"
+    }
+  ]
+}

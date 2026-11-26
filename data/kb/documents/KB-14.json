@@ -1,0 +1,16 @@
+{
+  "doc_id": "KB-14",
+  "title": "CDC Managing Blood Sugar and Preventing Complications",
+  "language": "en",
+  "topic": "monitoring",
+  "review_status": "approved",
+  "license_status": "approved",
+  "url": "https://www.cdc.gov/diabetes/treatment/index.html",
+  "pages": [
+    {
+      "page": 2,
+      "section": "Why Monitoring Blood Glucose Matters",
+      "text": "Regular blood glucose monitoring helps track the effects of food, physical activity, stress, and illness on blood sugar levels. Keeping blood glucose, blood pressure, and cholesterol close to target ranges reduces long-term microvascular complications (retinopathy, nephropathy, neuropathy) and macrovascular cardiovascular disease."
+    }
+  ]
+}

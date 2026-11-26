@@ -1,0 +1,26 @@
+{
+  "doc_id": "KB-03",
+  "title": "Quyết định 3087/QĐ-BYT - Hướng dẫn chẩn đoán và điều trị tiền đái tháo đường",
+  "language": "vi",
+  "topic": "screening_prediabetes",
+  "review_status": "approved",
+  "license_status": "approved",
+  "url": "https://kcb.vn/phac-do/huong-dan-chan-doan-va-dieu-tri-tien-dai-thao-duong.html",
+  "pages": [
+    {
+      "page": 4,
+      "section": "1. Tiêu chuẩn chẩn đoán tiền đái tháo đường",
+      "text": "Tiền đái tháo đường là tình trạng mức glucose huyết cao hơn bình thường nhưng chưa đạt tiêu chuẩn chẩn đoán đái tháo đường.\nChẩn đoán tiền đái tháo đường khi có một trong các rối loạn sau:\n- Rối loạn glucose huyết đói (IFG): Glucose huyết tương lúc đói từ 100 đến 125 mg/dL (5,6 - 6,9 mmol/L).\n- Rối loạn dung nạp glucose (IGT): Glucose huyết tương ở thời điểm 2 giờ sau nghiệm pháp dung nạp 75g glucose đường uống từ 140 đến 199 mg/dL (7,8 - 11,0 mmol/L).\n- HbA1c từ 5,7% đến 6,4% (39 - 47 mmol/mol)."
+    },
+    {
+      "page": 6,
+      "section": "2. Bảng điểm đánh giá nguy cơ đái tháo đường típ 2 ở người trưởng thành",
+      "text": "Bảng câu hỏi sàng lọc nguy cơ tiền đái tháo đường và đái tháo đường típ 2 theo Quyết định 3087/QĐ-BYT áp dụng cho người trưởng thành chưa được chẩn đoán ĐTĐ và không mang thai:\n- Tuổi: Dưới 40 tuổi (0 điểm); 40 - 49 tuổi (1 điểm); 50 - 59 tuổi (2 điểm); >= 60 tuổi (3 điểm).\n- Giới tính: Nam (1 điểm); Nữ (0 điểm).\n- Tiền sử đái tháo đường thai kỳ (ở nữ): Có (1 điểm); Không (0 điểm).\n- Gia đình đời thứ nhất (bố, mẹ, anh chị em ruột) mắc đái tháo đường: Có (1 điểm); Không (0 điểm).\n- Tăng huyết áp hoặc đang dùng thuốc huyết áp: Có (1 điểm); Không (0 điểm).\n- Hoạt động thể lực thường xuyên (>= 150 phút/tuần): Có (0 điểm); Không/Ít vận động (1 điểm).\n- Phân loại cân nặng theo BMI châu Á: BMI < 23 kg/m2 (0 điểm); 23 <= BMI < 25 kg/m2 (1 điểm); 25 <= BMI < 30 kg/m2 (2 điểm); BMI >= 30 kg/m2 (3 điểm).\nTổng điểm từ 5 điểm trở lên: Nguy cơ cao mắc tiền đái tháo đường hoặc đái tháo đường típ 2, khuyến nghị đi khám và xét nghiệm đường huyết."
+    },
+    {
+      "page": 10,
+      "section": "3. Can thiệp lối sống ở người tiền đái tháo đường",
+      "text": "Can thiệp lối sống tích cực là nền tảng điều trị tiền đái tháo đường: giảm 5% - 7% cân nặng ban đầu nếu thừa cân hoặc béo phì (BMI >= 23 kg/m2 ở người châu Á), duy trì hoạt động thể lực mức độ trung bình ít nhất 150 phút mỗi tuần (chia tối thiểu 3 - 5 ngày/tuần, không nghỉ quá 2 ngày liên tiếp), tăng cường chất xơ và rau xanh, hạn chế đường tinh luyện và đồ uống có đường."
+    }
+  ]
+}

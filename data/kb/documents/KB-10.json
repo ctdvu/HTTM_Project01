@@ -1,0 +1,16 @@
+{
+  "doc_id": "KB-10",
+  "title": "WHO Classification of Diabetes Mellitus (2019)",
+  "language": "en",
+  "topic": "diagnosis_management",
+  "review_status": "approved",
+  "license_status": "approved",
+  "url": "https://iris.who.int/handle/10665/325182",
+  "pages": [
+    {
+      "page": 11,
+      "section": "Classification and Pathophysiology of Diabetes Mellitus",
+      "text": "Diabetes mellitus is a group of metabolic disorders characterized by chronic hyperglycaemia resulting from defects in insulin secretion, insulin action, or both. Type 2 diabetes accounts for the vast majority of diabetes cases globally and is characterized by insulin resistance and progressive beta-cell dysfunction. Diagnosis in asymptomatic individuals requires confirmation with a repeat diagnostic test on a subsequent day."
+    }
+  ]
+}
