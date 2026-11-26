@@ -18,6 +18,7 @@ frontend/dist/
 
 # Word lock files & temporary backup/draft copies
 ~$*.docx
+*.tmp
 project01_v23_updated.docx
 project01_v23_boido.docx
 project01_v23_boido_full.docx
